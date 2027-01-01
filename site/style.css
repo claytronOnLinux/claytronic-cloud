@@ -177,7 +177,7 @@ h2 {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 18px;
 }
 
@@ -285,12 +285,16 @@ h2 {
 
 /* ---------- portfolio ---------- */
 
-.work-hero { padding-top: 72px; }
+#portfolio h2 { margin-bottom: 12px; }
+
+.section-intro {
+  margin: 0 0 30px;
+  max-width: 640px;
+  color: var(--text-dim);
+  font-size: 1.02rem;
+}
 
 .projects {
-  max-width: 1080px;
-  margin: 0 auto;
-  padding: 8px 24px 24px;
   display: grid;
   gap: 26px;
 }
@@ -365,26 +369,10 @@ h2 {
   opacity: .8;
 }
 
-/* ---------- card "more" link ---------- */
-
-.more {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin-top: 12px;
-  color: var(--accent);
-  text-decoration: none;
-  font-size: 0.9rem;
-  font-weight: 600;
-  transition: color .2s ease;
-}
-
-.more .ic { width: 15px; height: 15px; }
-.more:hover { color: var(--accent-bright); }
-
 /* ---------- responsive ---------- */
 
 @media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr; }
   .project { grid-template-columns: 1fr; }
 }
 
