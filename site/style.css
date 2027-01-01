@@ -1,5 +1,5 @@
 /* Claytronic Cloud — Clayton Winn
-   Minimal single-page, dark theme, cyan accent. */
+   Dark theme, cyan accent. */
 
 :root {
   --bg: #10141a;          /* charcoal, never pure black */
@@ -265,7 +265,8 @@ h2 {
   transition: color .2s ease;
 }
 
-.navlink:hover { color: var(--accent-bright); }
+.navlink:hover, .navlink[aria-current="page"] { color: var(--accent-bright); }
+.navlink[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; }
 
 .site-header .email-cta { margin-left: 0; }
 
@@ -446,14 +447,37 @@ h2 {
 .pay-panel h2 { font-size: 1.25rem; }
 .pay-panel .btn { margin: 8px 0; }
 .pay-panel hr { border: none; border-top: 1px solid var(--border); margin: 24px 0; }
+
+/* Customer updates */
+.updates-page { max-width: 900px; margin: 0 auto; padding: clamp(36px, 6vw, 72px) 24px 0; }
+.updates-page .lede { margin: 14px 0 36px; }
+.updates-page article {
+  display: grid;
+  grid-template-columns: 12rem 1fr;
+  gap: 28px;
+  padding: 36px 0;
+  border-top: 1px solid var(--border);
+}
+.updates-page time { padding-top: 5px; font-size: .93rem; font-weight: 600; color: var(--accent); }
+.updates-page h2 { font-size: clamp(1.35rem, 3vw, 1.65rem); line-height: 1.25; }
+.updates-page article p { color: #b3bfcc; margin: 12px 0; }
+.updates-page strong { color: var(--text); }
+.updates-page article a { display: inline-block; padding: 5px 0; color: var(--accent-bright); text-underline-offset: 4px; }
+@media (max-width: 700px) {
+  .updates-page { padding-inline: 20px; }
+  .updates-page article { grid-template-columns: 1fr; gap: 8px; padding: 26px 0; }
+  .updates-page time { padding-top: 0; }
+}
 @media (max-width: 850px) {
   .pricing-layout { grid-template-columns: 1fr; gap: 14px; }
   .estimate { position: static; }
 }
-@media (max-width: 600px) {
+@media (max-width: 660px) {
   .site-header { flex-wrap: wrap; gap: 12px; }
-  .header-nav { order: 3; width: 100%; gap: 28px; }
+  .header-nav { order: 3; width: 100%; flex-wrap: wrap; gap: 4px clamp(14px, 5vw, 28px); }
   .navlink { padding: 6px 0; }
+}
+@media (max-width: 600px) {
   .hero { padding-top: 36px; }
   .email-cta { padding: 7px 11px; }
   .package { flex-direction: column; align-items: stretch; gap: 12px; }
