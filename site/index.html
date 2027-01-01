@@ -7,9 +7,18 @@
 <title>Clayton Winn | Network &amp; Systems Consulting</title>
 <meta name="description" content="Based in Bakersfield, California, Clayton Winn helps small businesses with websites, email, Google Business Profiles, automation and IT support.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Clayton Winn | Network &amp; Systems Consulting">
-<meta property="og:description" content="Clayton Winn offers web design, IT consulting, automation and local AI for small businesses from his base in Bakersfield, California.">
+<meta property="og:title" content="Clayton Winn | Websites &amp; IT for Small Businesses">
+<meta property="og:description" content="Mobile-friendly websites, business email, Google listings and ongoing IT support in Bakersfield, California.">
 <meta property="og:site_name" content="Claytronic Cloud">
+<meta property="og:url" content="https://claytronic.cloud/">
+<meta property="og:image" content="https://claytronic.cloud/assets/claytronic-share.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Claytronic Cloud in Bakersfield, California. Websites and IT for small businesses.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://claytronic.cloud/assets/claytronic-share.png">
+<meta name="twitter:image:alt" content="Claytronic Cloud in Bakersfield, California. Websites and IT for small businesses.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -25,19 +34,22 @@
   "description": "Network and systems consulting and services provider."
 }
 </script>
-<link rel="stylesheet" href="style.css">
+<link rel="preload" as="font" href="/assets/fonts/dm-sans.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body id="top">
 
 <header class="site-header">
   <a class="brand" href="#top" aria-label="Claytronic Cloud home">
-    <svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M12 3a4 4 0 0 1 4 3.2A3.5 3.5 0 0 1 19 9.8a3.6 3.6 0 0 1 0 7.2H5a3.6 3.6 0 0 1 0-7.2A3.5 3.5 0 0 1 8 6.2A4 4 0 0 1 12 3Z"/>
-      <path d="M9 17h6" opacity=".55"/>
-    </svg>
+    <img class="mark" src="/assets/favicon.svg" alt="">
     <span>claytronic<span class="dim">.cloud</span></span>
   </a>
-  <nav class="header-nav" aria-label="Site">
+  <button class="menu-toggle" type="button" aria-controls="site-links" aria-expanded="false" hidden>
+    Menu
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg>
+  </button>
+  <nav class="header-nav" id="site-links" aria-label="Site">
+    <a class="navlink mobile-contact" href="#contact">Get in touch</a>
     <a class="navlink" href="#portfolio">Work</a>
     <a class="navlink" href="#pricing">Pricing</a>
     <a class="navlink" href="/updates">Updates</a>
@@ -49,22 +61,78 @@
   </a>
 </header>
 
-<main id="top">
+<main>
 
-  <section class="hero">
-    <p class="kicker">Websites &amp; IT for small businesses</p>
-    <h1>Clayton&nbsp;Winn</h1>
-    <p class="lede">I’m based in Bakersfield, California. I can build your website, set up your business email and Google listing, and keep your systems running. You’ll work directly with me from the first quote to the final test.</p>
-    <div class="actions">
-      <a class="btn primary" href="#pricing">See services &amp; prices</a>
-      <a class="btn ghost" href="#portfolio">See my work</a>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div class="intro">
+        <a href="#contact" class="kicker location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.75"/></svg> Bakersfield, California</a>
+        <h1 id="hero-title">Websites &amp; IT for<br><span class="accent">small businesses.</span></h1>
+      </div>
+      <div class="intro-copy">
+        <ul class="intro-services">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.1m2.8 0h.1"/></svg>Mobile-friendly websites</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Business email and Google listings</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-3a9 9 0 0 1 18 0v5a5 5 0 0 1-5 5h-3"/><rect x="3" y="11" width="4" height="6" rx="1.5"/><rect x="17" y="11" width="4" height="6" rx="1.5"/></svg>IT setup and ongoing support</li>
+        </ul>
+        <p class="intro-summary">Mobile-friendly websites, business email, Google listings and ongoing IT support.</p>
+        <div class="actions">
+          <a class="btn primary" href="#pricing">See services &amp; prices <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+          <a class="text-link" href="#portfolio">See my work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="contact-copy">
+      <div class="contact-heading">
+        <img class="portrait" src="/assets/clayton-winn.jpg" alt="" width="548" height="1280">
+        <div>
+          <h2 id="contact-title">Get in <span class="accent">touch</span></h2>
+          <span class="contact-name">Clayton Winn</span>
+        </div>
+      </div>
+      <p>Email or text. Tell me a little about your project and we’ll find a time to talk by phone or in person.</p>
+      <div class="contact-actions">
+        <a class="btn primary" href="mailto:Clayton@claytronic.cloud">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          Clayton@claytronic.cloud
+        </a>
+        <a class="btn text-me" href="sms:+16615578669">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4V6a2 2 0 0 1 2-2Z"/><path d="M8 9h8m-8 4h5"/></svg>
+          Text me
+        </a>
+      </div>
+    </div>
+    <div class="map">
+      <div class="map-surface">
+        <div class="cartography" aria-hidden="true">
+          <img src="assets/bakersfield.webp" loading="lazy" width="2400" height="1200" alt="">
+          <span class="route" style="left:40.2%;top:32%">99</span>
+          <span class="route" style="left:72%;top:69%">58</span>
+          <span class="route" style="left:69%;top:29.5%">178</span>
+          <span class="river">Kern River</span>
+        </div>
+        <canvas class="fog" aria-hidden="true" hidden></canvas>
+        <div class="city" aria-hidden="true"><i></i>Bakersfield</div>
+      </div>
+      <button type="button" class="replay" aria-label="Replay Bakersfield map animation" hidden></button>
+      <a class="source" href="https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html" target="_blank" rel="noopener noreferrer">U.S. Census Bureau · TIGER/Line 2025</a>
     </div>
   </section>
 
   <section id="pricing" aria-labelledby="pricing-title">
+    <div class="wrap">
+    <div class="pricing-head"><div>
     <p class="kicker">Small business services</p>
-    <h2 id="pricing-title">What will it cost?</h2>
-    <p class="section-intro">Pick the services you’re interested in to plan your budget. For every job, we’ll talk by phone, by video or in person before I review the details and send you a quote.</p>
+    <h2 id="pricing-title">What will it <span class="accent">cost?</span></h2></div>
+        <ul class="section-intro quote-steps">
+        <li>Pick the services you’re interested in.</li>
+        <li>We’ll talk</li>
+        <li>I’ll review the details and send you a quote.</li>
+      </ul>
+    </div>
     <div class="pricing-layout">
       <div class="service-list">
         <h3>Get your business online</h3>
@@ -80,29 +148,24 @@
         </label>
         <label class="choice">
           <input type="checkbox" id="email" value="150">
-          <span><strong>Business email</strong><small>One inbox at your domain, with two-step sign-in, account recovery and a test email. Google bills you separately for the subscription.</small></span>
+          <span><strong>Business email</strong><small>One Google Workspace inbox at your domain, with two-step sign-in, account recovery and a test email. Google bills you separately for the subscription. Selecting email also adds my $30/month support to the estimate. You can uncheck it below.</small></span>
           <b>$150</b>
         </label>
+        <label class="choice support-addon">
+          <input type="checkbox" id="support" value="30">
+          <span><strong>Optional Workspace support</strong><small>Get up to 30 minutes each month for quick questions and small changes to your business email or Google Business Profile. Unused time doesn’t carry over.</small></span>
+          <b>$30/mo</b>
+        </label>
         <div class="package">
-          <div><strong>All three for $600</strong><small>Save $25 on setup. Domain registration is separate at cost.</small></div>
-          <button type="button" id="bundle" hidden>Choose all three</button>
+          <div id="bundle-details"><strong>$600 setup + $30/month</strong><small>Bundle your website, Google Business Profile and business email with monthly Workspace support to save $25 on setup. Domain registration is separate at cost.</small></div>
+          <button type="button" id="bundle" aria-describedby="bundle-details" hidden>Choose bundle</button>
         </div>
         <a class="jump" href="#estimate" hidden>View estimate ↓</a>
         <h3>Day-to-day help</h3>
         <label class="choice">
-          <input type="checkbox" id="calendar" value="100">
-          <span><strong>Shared calendar</strong><small>One calendar for appointments or service calls, team access and a test booking.</small></span>
-          <b>$100</b>
-        </label>
-        <label class="choice">
           <input type="checkbox" id="migration" value="150">
           <span><strong>Move email and contacts</strong><small>Transfer from one account. I’ll check how much needs to move before quoting.</small></span>
           <b>From $150</b>
-        </label>
-        <label class="choice">
-          <input type="checkbox" id="support" value="30">
-          <span><strong>Optional Google support</strong><small>Up to 30 minutes each month for questions and small changes to your listing or inbox. Unused time doesn’t carry over.</small></span>
-          <b>$30/mo</b>
         </label>
         <label class="choice">
           <input type="checkbox" id="hourly" value="60">
@@ -111,22 +174,77 @@
         </label>
       </div>
       <aside id="estimate" class="estimate" aria-label="Planning estimate">
-        <h3>Planning estimate</h3>
+        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-3.5-2-3.5 2-3.5-2L5 21V4a1 1 0 0 1 1-1Z M9 8h6M9 12h4"/></svg> Planning estimate</h3>
         <div id="total" aria-live="polite" aria-atomic="true">
           <p>Select services to see your costs here.</p>
         </div>
         <p>Domain registration and provider fees are separate. Only a quote I personally send after we talk confirms the scope and price.</p>
-        <a id="request" class="btn primary" href="mailto:Clayton@claytronic.cloud?subject=Project%20inquiry">Request a conversation</a>
+        <a id="request" class="btn primary" href="mailto:Clayton@claytronic.cloud?subject=Project%20inquiry">Request a conversation <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
         <button type="button" id="copy" hidden>Copy estimate</button>
         <small id="copy-status" role="status"></small>
         <small>Opens your email app. You can also write to <a href="mailto:Clayton@claytronic.cloud">Clayton@claytronic.cloud</a>. A request doesn’t book work or commit you to pay.</small>
-        <a class="invoice-link" href="/pay">Already have an invoice? <span>Payment help ↗</span></a>
+        <a class="invoice-link" href="/pay">Already have an invoice? <span>Payment help</span></a>
       </aside>
+    </div>
+    </div>
+  </section>
+
+  <section id="portfolio" aria-labelledby="portfolio-title">
+    <h2 id="portfolio-title">Selected <span class="accent">work</span></h2>
+    <p class="section-intro">Sites I design and deploy for clients — every one live today. Built for speed, clarity, and the people who'll actually use them.</p>
+    <div class="projects">
+
+      <article class="project">
+        <a class="shot" href="https://wcdetail.pro/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/portfolio/wcdetail.jpg" alt="Screenshot of the West Costa Mobile Detailing website hero: a dark car on a driveway with a red call-to-action button" loading="lazy" decoding="async" width="1280" height="699">
+        </a>
+        <div class="info">
+          <h3>West Costa Mobile Detailing</h3>
+          <a class="url" href="https://wcdetail.pro/" target="_blank" rel="noopener noreferrer">
+            wcdetail.pro
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <p>Full-service mobile and in-shop auto detailing in Bakersfield. Package pricing, service guides, photo galleries, customer reviews, and an online request form that turns browsers into bookings.</p>
+          <p class="stack">Multi-section layout · self-hosted fonts · search-engine structured data · mobile-first</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="shot" href="https://trexplumbing.pro/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/portfolio/trex.jpg" alt="Screenshot of the T-Rex Plumbing website hero: bold white and red type on a dark background with a phone number button" loading="lazy" decoding="async" width="1280" height="699">
+        </a>
+        <div class="info">
+          <h3>T-Rex Plumbing</h3>
+          <a class="url" href="https://trexplumbing.pro/" target="_blank" rel="noopener noreferrer">
+            trexplumbing.pro
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <p>A licensed plumber's site built around the phone: tap-to-call front and center, a before-and-after project slider that sells the work, service galleries, and customer reviews.</p>
+          <p class="stack">Minimal single page · dark theme · before/after comparison · tap-to-call &amp; SMS</p>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="shot" href="https://westchestergardens.claytronic.cloud/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/portfolio/westchester.jpg" alt="Screenshot of the Westchester Gardens HOA website hero: a calm green panel with serif type beside a photo of the community buildings" loading="lazy" decoding="async" width="1280" height="699">
+        </a>
+        <div class="info">
+          <h3>Westchester Gardens HOA</h3>
+          <a class="url" href="https://westchestergardens.claytronic.cloud/" target="_blank" rel="noopener noreferrer">
+            westchestergardens.claytronic.cloud
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <p>A homeowners association site for a Bakersfield condo community: resident services, community news, a CC&amp;R and document library, and a resident guide — information residents actually need, in a calm, readable layout.</p>
+          <p class="stack">Document library · resident guide · community news · light editorial theme</p>
+        </div>
+      </article>
+
     </div>
   </section>
 
   <section class="work" id="work" aria-labelledby="work-title">
-    <h2 id="work-title">Systems &amp; consulting</h2>
+    <p class="kicker">More ways I can help</p>
+    <h2 id="work-title">Systems &amp; <span class="accent">consulting</span></h2>
     <div class="grid">
 
       <article class="card">
@@ -160,76 +278,31 @@
     </div>
   </section>
 
-  <section id="portfolio" aria-labelledby="portfolio-title">
-    <h2 id="portfolio-title">Selected work</h2>
-    <p class="section-intro">Sites I design and deploy for clients — every one live today. Built for speed, clarity, and the people who'll actually use them.</p>
-    <div class="projects">
-
-      <article class="project">
-        <a class="shot" href="https://wcdetail.pro/" target="_blank" rel="noopener noreferrer">
-          <img src="assets/portfolio/wcdetail.jpg" alt="Screenshot of the West Costa Mobile Detailing website hero: a dark car on a driveway with a red call-to-action button" decoding="async" width="1280" height="699">
+  <aside class="closing" aria-labelledby="closing-title">
+    <div class="wrap">
+      <h2 id="closing-title">Have a project <span class="accent">in mind?</span></h2>
+      <div class="closing-actions">
+        <a class="btn primary" href="mailto:Clayton@claytronic.cloud">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          Clayton@claytronic.cloud
         </a>
-        <div class="info">
-          <h3>West Costa Mobile Detailing</h3>
-          <a class="url" href="https://wcdetail.pro/" target="_blank" rel="noopener noreferrer">
-            wcdetail.pro
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-          </a>
-          <p>Full-service mobile and in-shop auto detailing in Bakersfield. Package pricing, service guides, photo galleries, customer reviews, and an online request form that turns browsers into bookings.</p>
-          <p class="stack">Multi-section layout · self-hosted fonts · search-engine structured data · mobile-first</p>
-        </div>
-      </article>
-
-      <article class="project">
-        <a class="shot" href="https://trexplumbing.pro/" target="_blank" rel="noopener noreferrer">
-          <img src="assets/portfolio/trex.jpg" alt="Screenshot of the T-Rex Plumbing website hero: bold white and red type on a dark background with a phone number button" decoding="async" width="1280" height="699">
+        <a class="btn text-me" href="sms:+16615578669">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4V6a2 2 0 0 1 2-2Z"/><path d="M8 9h8m-8 4h5"/></svg>
+          Text me
         </a>
-        <div class="info">
-          <h3>T-Rex Plumbing</h3>
-          <a class="url" href="https://trexplumbing.pro/" target="_blank" rel="noopener noreferrer">
-            trexplumbing.pro
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-          </a>
-          <p>A licensed plumber's site built around the phone: tap-to-call front and center, a before-and-after project slider that sells the work, service galleries, and customer reviews.</p>
-          <p class="stack">Minimal single page · dark theme · before/after comparison · tap-to-call &amp; SMS</p>
-        </div>
-      </article>
-
-      <article class="project">
-        <a class="shot" href="https://westchestergardens.claytronic.cloud/" target="_blank" rel="noopener noreferrer">
-          <img src="assets/portfolio/westchester.jpg" alt="Screenshot of the Westchester Gardens HOA website hero: a calm green panel with serif type beside a photo of the community buildings" decoding="async" width="1280" height="699">
-        </a>
-        <div class="info">
-          <h3>Westchester Gardens HOA</h3>
-          <a class="url" href="https://westchestergardens.claytronic.cloud/" target="_blank" rel="noopener noreferrer">
-            westchestergardens.claytronic.cloud
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-          </a>
-          <p>A homeowners association site for a Bakersfield condo community: resident services, community news, a CC&amp;R and document library, and a resident guide — information residents actually need, in a calm, readable layout.</p>
-          <p class="stack">Document library · resident guide · community news · light editorial theme</p>
-        </div>
-      </article>
-
+      </div>
     </div>
-  </section>
-
-  <section class="contact" id="contact" aria-labelledby="contact-title">
-    <h2 id="contact-title">Get in touch</h2>
-    <p>Project questions, consulting, or just saying hello — the inbox is open.</p>
-    <a class="btn primary" href="mailto:Clayton@claytronic.cloud">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-      Clayton@claytronic.cloud
-    </a>
-  </section>
-
+  </aside>
 </main>
 
 <footer class="site-footer">
   <span>© 2026 Clayton Winn</span>
-  <span class="dot" aria-hidden="true">·</span>
-  <a href="mailto:Clayton@claytronic.cloud">Clayton@claytronic.cloud</a>
+  <span>Bakersfield, California</span>
+  <a href="#top">Back to top ↑</a>
 </footer>
 
+<script src="/menu.js" defer></script>
+<script src="/map.js" defer></script>
 <script src="/estimate.js" defer></script>
 </body>
 </html>
