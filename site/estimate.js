@@ -13,10 +13,10 @@ const address = 'Clayton@claytronic.cloud';
 let message = '';
 
 const projectPrompts = {
-  website: 'What do you offer? Should visitors call, book, or request a quote? Add your site link if you have one.',
-  profile: 'New listing or an update? Add your Google listing link if available.',
+  website: 'What do you offer? Should visitors call, book, or request a quote?',
+  profile: 'New listing or an update? Share a link if you have one.',
   email: 'What address would you like? Do you own the domain?',
-  support: 'What help might you need each month? Unsure is fine.',
+  support: 'What help might you need each month?',
   migration: 'Which provider do you use? What needs to move?',
   hourly: 'What needs fixing? Name the site, device, or app.'
 };
@@ -30,14 +30,28 @@ function buildMessage(selected, rows, bundled) {
   });
   if (!details.length) details.push('My project\n[What would you like to do? A sentence or two is plenty.]');
 
+  const needsBusinessInfo = selected.some(field => ['website', 'profile', 'email'].includes(field.id));
+  const businessInfo = needsBusinessInfo
+    ? [
+        'My business',
+        '[Your name and business name]',
+        '[Business phone]',
+        '[Current email]',
+        '[Business address or service area]',
+        '[Business license number, if applicable]',
+        '[Which details should stay private?]'
+      ].join('\n')
+    : 'About me\n[Your name, business name, and city or service area]';
   const sections = [
     'Hi Clayton,',
     'Can we find a time to talk about my project?',
-    '[Fill in what you can. Delete this line and any unused prompts. No passwords or payment details, please.]',
-    'About me\n[Your name, business name, and city or service area]',
+    '[Fill in what you can. Delete unused prompts. No passwords or payment details, please.]',
+    businessInfo,
     ...details,
     'Timing\n[Ideal start date or deadline, if any]',
-    'Getting in touch\n[Phone or in person? Suggest a day and time. Add your number for a call or text.]'
+    'Getting in touch\n' + (needsBusinessInfo
+      ? '[Phone or in person? Suggest a day and time.]'
+      : '[Phone or in person? Suggest a day and time. Add your number for a call or text.]')
   ];
   if (selected.length) {
     const costs = rows.map(([label, cost]) => label + '  ' + cost);

@@ -344,15 +344,12 @@ p { text-wrap:pretty }
   .city i { transition:transform .18s ease }
   .map:has(.replay:hover) .city i { transform:scale(1.15) }
 }
-.source { position:absolute;right:22px;bottom:13px;text-decoration:none;font-size:11px;color:#f4f7fb }
-.source:hover { text-decoration:underline;color:white }
 @media (max-width:850px) {
   .contact-copy { padding:36px 0 0;width:min(var(--wrap),594px);margin:auto }
   .contact-copy p { max-width:53ch;font-size:1rem;margin:14px 0 20px }
   .map { position:relative;height:330px;--center:50% }
   .map-surface::after { background:linear-gradient(var(--night),transparent 24%,transparent 78%,var(--night)) }
   .cartography { width:max(110%,640px) }
-  .source { right:16px;bottom:12px;font-size:10px }
   .replay { inset:0;width:100% }
   .city { font-size:20px }
   .river { left:45%;top:24% }
