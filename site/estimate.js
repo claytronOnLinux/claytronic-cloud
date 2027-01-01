@@ -2,6 +2,9 @@ const options = [...document.querySelectorAll('.choice input')];
 const bundle = document.querySelector('#bundle');
 const email = document.querySelector('#email');
 const support = document.querySelector('#support');
+const websiteCare = document.querySelector('#care-site');
+const both = document.querySelector('#both');
+const combinedPrice = 50;
 let supportAddedByEmail = false;
 const bundleItems = ['website', 'profile', 'email', 'support'].map(id => document.getElementById(id));
 const bundleSelected = () => bundleItems.every(field => field.checked);
@@ -16,13 +19,16 @@ const projectPrompts = {
   website: 'What do you offer? Should visitors call, book, or request a quote?',
   profile: 'New listing or an update? Share a link if you have one.',
   email: 'What address would you like? Do you own the domain?',
-  support: 'What help might you need each month?',
+  support: 'What email or listing help do you need?',
+  'care-site': 'What needs regular updates?',
   migration: 'Which provider do you use? What needs to move?',
   hourly: 'What needs fixing? Name the site, device, or app.'
 };
 
 function buildMessage(selected, rows, bundled) {
-  const details = selected.map(field => {
+  const combined = support.checked && websiteCare.checked;
+  const details = selected.filter(field => !(combined && field === websiteCare)).map(field => {
+    if (combined && field === support) return 'Workspace support + Website care\n[What needs regular attention?]';
     const name = field === support && bundled
       ? 'Workspace support (included in bundle)'
       : field.closest('label').querySelector('strong').textContent;
@@ -68,15 +74,21 @@ function update() {
   const selected = options.filter(field => field.checked);
   const bundled = bundleSelected();
   bundle.textContent = bundled ? 'Remove bundle' : 'Choose bundle';
-  const oneTime = selected.filter(field => !['hourly', 'support'].includes(field.id));
+  const combined = support.checked && websiteCare.checked;
+  both.textContent = combined ? 'Remove both' : 'Choose both';
+  both.setAttribute('aria-pressed', String(combined));
+  bundle.setAttribute('aria-pressed', String(bundled));
+  const oneTime = selected.filter(field => !['hourly', 'support', 'care-site'].includes(field.id));
   const subtotal = oneTime.reduce((sum, field) => sum + Number(field.value), 0);
   const has = id => selected.some(field => field.id === id);
   const setupTotal = subtotal - (bundled ? 25 : 0);
   const rows = [];
   if (bundled) rows.push(['Bundle savings', '−$25']);
   if (subtotal) rows.push([has('migration') ? 'Starting total' : 'One-time total', '$' + setupTotal]);
-  const monthly = support.checked ? '$' + support.value + '/mo' : '';
-  if (monthly) rows.push(['Workspace support', monthly]);
+  const plan = combined ? 'Both plans' : support.checked ? 'Workspace support' : 'Website care';
+  const price = combined ? combinedPrice : support.checked ? support.value : websiteCare.checked ? websiteCare.value : 0;
+  const monthly = price ? '$' + price + '/mo' : '';
+  if (monthly) rows.push([plan, monthly]);
   if (has('hourly')) rows.push(['Time quoted separately', '$60/hr']);
   total.replaceChildren();
   if (!rows.length) {
@@ -100,7 +112,13 @@ function update() {
   jump.textContent = ['View estimate', setupPrice, monthly].filter(Boolean).join(' · ') + ' ↓';
   statusText.textContent = '';
 }
-bundle.hidden = false;
+both.hidden = bundle.hidden = false;
+both.addEventListener('click', () => {
+  supportAddedByEmail = false;
+  const choose = !(support.checked && websiteCare.checked);
+  support.checked = websiteCare.checked = choose;
+  update();
+});
 bundle.addEventListener('click', () => {
   supportAddedByEmail = false;
   const choose = !bundleSelected();
