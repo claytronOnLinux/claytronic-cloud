@@ -34,6 +34,8 @@
   </a>
   <nav class="header-nav" aria-label="Site">
     <a class="navlink" href="#portfolio">Work</a>
+    <a class="navlink" href="#pricing">Pricing</a>
+    <a class="navlink" href="/pay">Pay invoice</a>
   </nav>
   <a class="email-cta" href="mailto:Clayton@claytronic.cloud">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
@@ -44,20 +46,81 @@
 <main id="top">
 
   <section class="hero">
-    <p class="kicker">Network &amp; Systems Consulting</p>
+    <p class="kicker">Websites &amp; IT consulting</p>
     <h1>Clayton&nbsp;Winn</h1>
-    <p class="lede">I keep systems, automation, and local AI running — and build the websites that represent them. From spec'ing out a Mac to setting up the harness, handled end to end.</p>
+    <p class="lede">I build websites for local businesses, set up email and Google listings, and help with the systems behind the scenes. You work directly with me, from the first quote to the final test.</p>
     <div class="actions">
-      <a class="btn primary" href="mailto:Clayton@claytronic.cloud">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-        Clayton@claytronic.cloud
-      </a>
+      <a class="btn primary" href="#pricing">See services &amp; prices</a>
       <a class="btn ghost" href="#portfolio">See my work</a>
     </div>
   </section>
 
+  <section id="pricing" aria-labelledby="pricing-title">
+    <p class="kicker">Small business services</p>
+    <h2 id="pricing-title">What will it cost?</h2>
+    <p class="section-intro">Pick the services you’re interested in to plan your budget. For every job, we’ll talk by phone, by video or in person before I review the details and send you a quote.</p>
+    <div class="pricing-layout">
+      <div class="service-list">
+        <h3>Get your business online</h3>
+        <label class="choice">
+          <input type="checkbox" id="website" value="350">
+          <span><strong>One-page website</strong><small>Your services, photos and contact details on a phone-friendly site. Includes launch and one round of changes.</small></span>
+          <b>$350</b>
+        </label>
+        <label class="choice">
+          <input type="checkbox" id="profile" value="125">
+          <span><strong>Google Business Profile</strong><small>I’ll set up your free listing with your hours, service area and photos, and help with verification. Google decides when and where you appear.</small></span>
+          <b>$125</b>
+        </label>
+        <label class="choice">
+          <input type="checkbox" id="email" value="150">
+          <span><strong>Business email</strong><small>One inbox at your domain, with two-step sign-in, account recovery and a test email. Google bills you separately for the subscription.</small></span>
+          <b>$150</b>
+        </label>
+        <div class="package">
+          <div><strong>All three for $600</strong><small>Save $25 on setup. Domain registration is separate at cost.</small></div>
+          <button type="button" id="bundle" hidden>Choose all three</button>
+        </div>
+        <a class="jump" href="#estimate" hidden>View estimate ↓</a>
+        <h3>Day-to-day help</h3>
+        <label class="choice">
+          <input type="checkbox" id="calendar" value="100">
+          <span><strong>Shared calendar</strong><small>One calendar for appointments or service calls, team access and a test booking.</small></span>
+          <b>$100</b>
+        </label>
+        <label class="choice">
+          <input type="checkbox" id="migration" value="150">
+          <span><strong>Move email and contacts</strong><small>Transfer from one account. I’ll check how much needs to move before quoting.</small></span>
+          <b>From $150</b>
+        </label>
+        <label class="choice">
+          <input type="checkbox" id="support" value="30">
+          <span><strong>Optional Google support</strong><small>Up to 30 minutes each month for questions and small changes to your listing or inbox. Unused time doesn’t carry over.</small></span>
+          <b>$30/mo</b>
+        </label>
+        <label class="choice">
+          <input type="checkbox" id="hourly" value="60">
+          <span><strong>Website changes &amp; IT help</strong><small>Website edits, Wi-Fi, equipment, payment systems and troubleshooting. One hour minimum for changes, two for new projects.</small></span>
+          <b>$60/hr</b>
+        </label>
+      </div>
+      <aside id="estimate" class="estimate" aria-label="Planning estimate">
+        <h3>Planning estimate</h3>
+        <div id="total" aria-live="polite" aria-atomic="true">
+          <p>Select services to see your costs here.</p>
+        </div>
+        <p>Domain registration and provider fees are separate. Only a quote I personally send after we talk confirms the scope and price.</p>
+        <a id="request" class="btn primary" href="mailto:Clayton@claytronic.cloud?subject=Project%20inquiry">Request a conversation</a>
+        <button type="button" id="copy" hidden>Copy estimate</button>
+        <small id="copy-status" role="status"></small>
+        <small>Opens your email app. You can also write to <a href="mailto:Clayton@claytronic.cloud">Clayton@claytronic.cloud</a>. A request doesn’t book work or commit you to pay.</small>
+        <a class="invoice-link" href="/pay">Already have an invoice? <span>Payment help ↗</span></a>
+      </aside>
+    </div>
+  </section>
+
   <section class="work" id="work" aria-labelledby="work-title">
-    <h2 id="work-title">What I do</h2>
+    <h2 id="work-title">Systems &amp; consulting</h2>
     <div class="grid">
 
       <article class="card">
@@ -161,5 +224,6 @@
   <a href="mailto:Clayton@claytronic.cloud">Clayton@claytronic.cloud</a>
 </footer>
 
+<script src="/estimate.js" defer></script>
 </body>
 </html>

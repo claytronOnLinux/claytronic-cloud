@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Pay an invoice | Claytronic Cloud</title>
+<link rel="icon" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+<script defer src="/pay.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="/"><img class="mark" alt="" src="/assets/favicon.svg"><span>claytronic<span class="dim">.cloud</span></span></a>
+  <a class="navlink" href="/#pricing">Services &amp; pricing</a>
+</header>
+<main class="pay-page">
+  <p class="kicker">Clayton Winn · Client payments</p>
+  <h1>Pay an invoice</h1>
+  <div class="pay-panel">
+    <div id="instructions">
+      <h2 id="heading">Look for your invoice link</h2>
+      <p id="details">After we talk and agree on the work and price, I’ll send you a private invoice link by email or text. Open that link to review your invoice and pay through Square.</p>
+      <p>Can’t find it? Email me your business name so I can resend it. Please leave out card and bank details.</p>
+      <a class="btn primary" href="mailto:Clayton@claytronic.cloud?subject=Please%20resend%20my%20invoice&amp;body=Hi%20Clayton%2C%20please%20resend%20the%20invoice%20for%20">Request another link</a>
+      <hr>
+      <h2>Starting a new job?</h2>
+      <p>Every job starts with a phone call, video call or in-person meeting. I’ll review the details and send you a quote myself.</p>
+      <a href="/#pricing">See prices and start a conversation →</a>
+    </div>
+    <div id="approved" hidden>
+      <h2>Review your invoice on Square</h2>
+      <p>Check that the business, work and total match what we agreed on. You’ll see the balance and available ways to pay on Square.</p>
+      <a class="btn primary" id="checkout" rel="noreferrer">Continue to Square →</a>
+      <p>Opening your invoice won’t charge you. Keep this link private.</p>
+      <hr>
+      <p>Something look off? <a href="mailto:Clayton@claytronic.cloud?subject=Invoice%20question">Ask Clayton before paying</a>.</p>
+    </div>
+  </div>
+</main>
+</body>
+</html>
