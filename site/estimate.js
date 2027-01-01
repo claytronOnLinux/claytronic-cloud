@@ -10,7 +10,45 @@ const request = document.querySelector('#request');
 const copy = document.querySelector('#copy');
 const statusText = document.querySelector('#copy-status');
 const address = 'Clayton@claytronic.cloud';
-let summary = '';
+let message = '';
+
+const projectPrompts = {
+  website: 'What do you offer? Should visitors call, book, or request a quote? Add your site link if you have one.',
+  profile: 'New listing or an update? Add your Google listing link if available.',
+  email: 'What address would you like? Do you own the domain?',
+  support: 'What help might you need each month? Unsure is fine.',
+  migration: 'Which provider do you use? What needs to move?',
+  hourly: 'What needs fixing? Name the site, device, or app.'
+};
+
+function buildMessage(selected, rows, bundled) {
+  const details = selected.map(field => {
+    const name = field === support && bundled
+      ? 'Workspace support (included in bundle)'
+      : field.closest('label').querySelector('strong').textContent;
+    return name + '\n[' + projectPrompts[field.id] + ']';
+  });
+  if (!details.length) details.push('My project\n[What would you like to do? A sentence or two is plenty.]');
+
+  const sections = [
+    'Hi Clayton,',
+    'Can we find a time to talk about my project?',
+    '[Fill in what you can. Delete this line and any unused prompts. No passwords or payment details, please.]',
+    'About me\n[Your name, business name, and city or service area]',
+    ...details,
+    'Timing\n[Ideal start date or deadline, if any]',
+    'Getting in touch\n[Phone or in person? Suggest a day and time. Add your number for a call or text.]'
+  ];
+  if (selected.length) {
+    const costs = rows.map(([label, cost]) => label + '  ' + cost);
+    if (selected.some(field => field.id === 'hourly')) {
+      costs.push('Minimum of one hour for changes or two for new projects.');
+    }
+    sections.push(['Planning estimate', ...costs].join('\n'),
+      'Domain and provider fees are separate. Please send me a quote after we talk.');
+  }
+  return sections.join('\n\n');
+}
 
 function update() {
   const selected = options.filter(field => field.checked);
@@ -39,17 +77,11 @@ function update() {
     line.append(label, amount);
     total.append(line);
   }
-  const names = selected.map(field => field === support && bundled
-    ? 'Workspace support (included in bundle)'
-    : field.closest('label').querySelector('strong').textContent);
-  summary = [...names, '', ...rows.map(row => row.join('  ')), '',
-    'Planning estimate only. Clayton will confirm the details and send a quote after we talk. Domain and provider fees are separate.',
-    ...(has('hourly') ? ['Minimum of one hour for changes or two for new projects.'] : [])].join('\n');
-  const message = ['Hi Clayton,', '', 'Can we arrange a time to discuss my project?', '',
-    selected.length ? summary : '', '', 'Business name and location', '', 'What I need help with', '', 'How I’d like to talk (by phone or in person)', '', 'Best time and way to reach me', ''].join('\r\n');
-  request.href = 'mailto:' + address + '?subject=Project%20conversation%20request&body=' + encodeURIComponent(message);
+  message = buildMessage(selected, rows, bundled);
+  request.href = 'mailto:' + address + '?subject=Project%20conversation%20request&body=' + encodeURIComponent(message.replaceAll('\n', '\r\n'));
   const jump = document.querySelector('.jump');
-  jump.hidden = copy.hidden = !selected.length;
+  jump.hidden = !selected.length;
+  copy.hidden = false;
   const setupPrice = subtotal ? '$' + setupTotal + (has('migration') ? '+' : '') : '';
   jump.textContent = ['View estimate', setupPrice, monthly].filter(Boolean).join(' · ') + ' ↓';
   statusText.textContent = '';
@@ -78,10 +110,10 @@ options.forEach(field => field.addEventListener('change', () => {
 }));
 copy.addEventListener('click', async () => {
   try {
-    await navigator.clipboard.writeText(summary);
-    statusText.textContent = 'Copied. Paste this into an email to Clayton.';
+    await navigator.clipboard.writeText(message);
+    statusText.textContent = 'Copied. Paste into an email to ' + address + ' and fill in the brackets.';
   } catch {
-    statusText.textContent = summary;
+    statusText.textContent = 'Select and copy the draft below.\n\n' + message;
   }
 });
 window.addEventListener('pageshow', update);
