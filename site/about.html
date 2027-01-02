@@ -5,7 +5,8 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meet Clayton Winn | Claytronic Cloud</title>
-<meta name="description" content="Based in Bakersfield, California, Clayton Winn helps small businesses with websites, email, Google Business Profiles, automation and IT support.">
+<link rel="canonical" href="https://claytronic.cloud/about">
+<meta name="description" content="Meet Clayton Winn, the Bakersfield web designer behind Claytronic Cloud. Learn how I work with small business owners on websites, email and Google listings.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Meet Clayton Winn | Claytronic Cloud">
 <meta property="og:description" content="A local tech person for small business owners, from the first setup to the next question.">
@@ -22,16 +23,37 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Clayton Winn",
-  "email": "Clayton@claytronic.cloud",
-  "jobTitle": "Network & Systems Consultant",
-  "workLocation": {
-    "@type": "City",
-    "name": "Bakersfield",
-    "containedInPlace": {"@type": "State", "name": "California"}
-  },
-  "description": "Network and systems consulting and services provider."
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://claytronic.cloud/about#clayton",
+      "name": "Clayton Winn",
+      "url": "https://claytronic.cloud/about",
+      "image": "https://claytronic.cloud/assets/clayton-winn.jpg",
+      "worksFor": {
+        "@id": "https://claytronic.cloud/#business"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://claytronic.cloud/#business",
+      "name": "Claytronic Cloud",
+      "url": "https://claytronic.cloud/",
+      "areaServed": {
+        "@type": "City",
+        "name": "Bakersfield",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "California"
+        }
+      },
+      "email": "clayton@claytronic.cloud",
+      "founder": {
+        "@id": "https://claytronic.cloud/about#clayton"
+      },
+      "description": "Small business web design, Google Workspace setup and IT support in Bakersfield, California."
+    }
+  ]
 }
 </script>
 <link rel="preload" as="font" href="/assets/fonts/dm-sans.woff2" type="font/woff2" crossorigin>
@@ -68,7 +90,7 @@
     <div>
       <p class="kicker">Bakersfield, California</p>
       <h1>Hi, I’m <span class="accent">Clayton.</span></h1>
-      <p class="bio-lead">I help small business owners in Bakersfield get started with business email, a website and a Google Business Profile.</p>
+      <p class="bio-lead">I help small business owners in Bakersfield get started with business email, <a class="design-link" href="/bakersfield-web-design">a one-page website</a> and a Google Business Profile.</p>
       <p>Maybe you’re sending estimates from your personal inbox and want an address like <span>sam@yourbusiness.com</span>. I’ll set it up through Google Workspace and show you how to send and receive mail in Gmail.</p>
       <p>If email is all you need right now, we can start there.</p>
       <a class="text-link" href="/#portfolio">See my work <span aria-hidden="true">→</span></a>

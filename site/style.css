@@ -449,3 +449,50 @@ p { text-wrap:pretty }
   .call-options { width:100%;justify-items:stretch }
   .call-options .btn.primary { font-size:15px;text-align:center;padding:13px 9px }
 }
+
+/* Web design links and service page */
+.website-choice { padding-bottom:4px }
+.website-details { display:inline-block;margin:0 0 12px 38px;padding-block:6px;color:var(--accent);font-size:.94rem;font-weight:650 }
+.design-link,.design-actions a:not(.btn),.designer span,.example-pair h3 span { color:var(--glow) }
+.design-link:hover,.design-actions a:not(.btn):hover { color:white }
+.design-intro,.design-examples { padding-block:clamp(40px,5vw,76px) }
+.design-intro { display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);column-gap:7%;align-items:center }
+.design-heading { align-self:end }
+.design-heading h1 { margin-top:15px;line-height:1.04;text-wrap:balance;font-size:clamp(2.65rem,4.8vw,4.4rem) }
+.designer { grid-column:2;grid-row:1/3;justify-self:center;width:min(100%,330px);text-decoration:none }
+.designer > span { display:block;text-align:center;font-weight:600;margin-top:12px }
+.designer:hover > span,.example-pair a:hover h3 { text-decoration:underline }
+.design-copy { align-self:start }
+.design-copy p { max-width:51ch;margin-top:16px;line-height:1.55;color:var(--soft);font-size:clamp(1.05rem,1.35vw,1.2rem) }
+.design-actions { display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:24px;align-items:center;font-size:.96rem;font-weight:600 }
+.design-actions a:not(.btn) { padding-block:10px }
+.design-note { margin-top:14px;color:var(--muted);font-size:1.06rem }
+.design-examples h2 { margin:12px 0 34px;text-wrap:balance }
+.example-pair { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(30px,4vw,64px) }
+.example-pair a { display:block;text-decoration:none }
+.example-pair .shot { border:1px solid #ffffff30;border-radius:14px }
+.example-pair img { display:block }
+.example-pair h3 { margin:20px 0 10px;line-height:1.24 }
+.example-pair p { color:var(--soft);max-width:54ch }
+.design-questions { background:white;color:var(--ink);--accent:#076f68;padding-block:clamp(36px,5vw,72px) }
+.design-questions .wrap { display:grid;grid-template-columns:2fr 3fr;gap:5% }
+.design-questions .support-faq { margin:0 }
+.design-questions summary { font-size:1.05rem }
+@media(max-width:850px) {
+  .design-intro,.design-examples,.design-questions .wrap { max-width:594px }
+  .design-intro { grid-template-columns:auto 1fr;column-gap:18px }
+  .design-heading { grid-column:1/-1 }
+  .design-heading h1 { font-size:clamp(2.05rem,8.9vw,3.6rem) }
+  .designer { grid-column:1;grid-row:2;width:76px;align-self:start;margin-top:22px }
+  .designer img { border-radius:14px }
+  .designer > span { display:none }
+  .design-copy { display:contents }
+  .design-copy p:first-child { align-self:center;margin-top:20px }
+  .design-copy p + p,.design-actions { grid-column:1/-1 }
+  .design-questions .wrap,.example-pair { grid-template-columns:1fr;gap:30px }
+}
+@media(max-width:540px) {
+  .website-details { margin-left:32px }
+  .design-actions { flex-direction:column;align-items:stretch;text-align:center;gap:6px }
+  .design-actions .btn { width:100% }
+}

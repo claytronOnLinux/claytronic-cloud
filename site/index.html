@@ -4,8 +4,9 @@
 <meta charset="UTF-8">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clayton Winn | Websites &amp; IT for Small Businesses</title>
-<meta name="description" content="Based in Bakersfield, California, Clayton Winn helps small businesses with websites, email, Google Business Profiles, automation and IT support.">
+<title>Bakersfield Web Design &amp; Small Business IT | Claytronic Cloud</title>
+<link rel="canonical" href="https://claytronic.cloud/">
+<meta name="description" content="I build mobile-friendly websites for small businesses in Bakersfield, CA. See my work, compare prices and book a free 15-minute call with me, Clayton Winn.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Clayton Winn | Websites &amp; IT for Small Businesses">
 <meta property="og:description" content="A local tech person for small business owners, from the first setup to the next question.">
@@ -22,16 +23,45 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Clayton Winn",
-  "email": "Clayton@claytronic.cloud",
-  "jobTitle": "Network & Systems Consultant",
-  "workLocation": {
-    "@type": "City",
-    "name": "Bakersfield",
-    "containedInPlace": {"@type": "State", "name": "California"}
-  },
-  "description": "Network and systems consulting and services provider."
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "Claytronic Cloud",
+      "url": "https://claytronic.cloud/",
+      "publisher": {
+        "@id": "https://claytronic.cloud/#business"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://claytronic.cloud/#business",
+      "name": "Claytronic Cloud",
+      "url": "https://claytronic.cloud/",
+      "areaServed": {
+        "@type": "City",
+        "name": "Bakersfield",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "California"
+        }
+      },
+      "email": "clayton@claytronic.cloud",
+      "founder": {
+        "@id": "https://claytronic.cloud/about#clayton"
+      },
+      "description": "Small business web design, Google Workspace setup and IT support in Bakersfield, California."
+    },
+    {
+      "@type": "Person",
+      "@id": "https://claytronic.cloud/about#clayton",
+      "name": "Clayton Winn",
+      "url": "https://claytronic.cloud/about",
+      "image": "https://claytronic.cloud/assets/clayton-winn.jpg",
+      "worksFor": {
+        "@id": "https://claytronic.cloud/#business"
+      }
+    }
+  ]
 }
 </script>
 <link rel="preload" as="font" href="/assets/fonts/dm-sans.woff2" type="font/woff2" crossorigin>
@@ -147,11 +177,12 @@
           <button type="button" id="bundle" aria-describedby="bundle-details" hidden>Choose bundle</button>
         </div>
         <h3>Pick individual services</h3>
-        <label class="choice">
+        <label class="choice website-choice">
           <input type="checkbox" id="website" value="350">
           <span><strong>One-page website</strong><small>Your services, photos and contact details on a phone-friendly site. Includes launch and one round of changes.</small></span>
           <b>$350</b>
         </label>
+        <a class="website-details" href="/bakersfield-web-design">What’s included in a one-page website?</a>
         <label class="choice">
           <input type="checkbox" id="profile" value="125">
           <span><strong>Google Business Profile</strong><small>I’ll set up your free listing with your hours, service area and photos, and help with verification. Google decides when and where you appear.</small></span>
@@ -227,7 +258,7 @@
 
   <section id="portfolio" aria-labelledby="portfolio-title">
     <h2 id="portfolio-title">Selected <span class="accent">work</span></h2>
-    <p class="section-intro">Sites I design and deploy for clients — every one live today. Built for speed, clarity, and the people who'll actually use them.</p>
+    <p class="section-intro">Here are a few sites I’ve built for people in Bakersfield. <a class="design-link" href="/bakersfield-web-design#examples">See how I designed two of them.</a></p>
     <div class="projects">
 
       <article class="project">
