@@ -4,7 +4,7 @@
   if (address) {
     const name = document.getElementById('mail-name');
     const domain = document.getElementById('mail-domain');
-    const ideas = document.querySelectorAll('.address-ideas button');
+    const ideas = document.querySelectorAll('.address-ideas .answer button');
     const preview = () => {
       const user = name.value.trim();
       const host = domain.value.trim().toLowerCase().replace(/^https?:\/\//, '').split('/')[0];

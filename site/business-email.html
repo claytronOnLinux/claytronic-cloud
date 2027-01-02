@@ -118,9 +118,14 @@
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/services.css">
 <link rel="stylesheet" href="/interior.css">
+<link rel="stylesheet" href="/access.css">
+<script defer src="/access.js"></script>
 </head>
 <body id="top">
 
+<nav class="access-tools" aria-label="Page shortcuts">
+  <a href="#main">Skip to main content</a>
+</nav>
 <header class="site-header">
   <a class="brand" href="/" aria-label="Claytronic Cloud home">
     <img class="mark" src="/assets/favicon.svg" alt="">
@@ -140,7 +145,7 @@
     <a class="navlink menu-close" href="#top">Close menu</a>
   </nav>
   <a class="email-cta" href="mailto:Clayton@claytronic.cloud">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
     Email me
   </a>
 </header>
@@ -148,7 +153,7 @@
   <a href="/">Home</a><span aria-hidden="true">›</span><span aria-current="page">Business email</span>
 </nav>
 
-<main class="services business-email">
+<main id="main" tabindex="-1" class="services business-email">
   <section class="wrap service-lead">
     <div>
       <p class="kicker">Google Workspace setup · Bakersfield, CA</p>
@@ -156,7 +161,7 @@
       <p class="service-copy">I’ll set up one inbox so you can send estimates, invoices and replies from your business address using Gmail. My setup fee is $150. Google bills you separately for Workspace.</p>
       <div class="service-actions call-options">
         <a class="btn primary" href="https://book.squareup.com/appointments/si50hyxos5qbli/location/LB9AQMAS12CYV/services/6EKV4YYJ7U57EAE4ZFHJQ6M7" rel="noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
           Request a free 15-minute call
         </a>
         <a class="price-link" href="#setup">What the $150 covers <span aria-hidden="true">↓</span></a>
@@ -172,27 +177,29 @@
         <label>Domain<input id="mail-domain" maxlength="100" value="example.com" inputmode="url" spellcheck="false" autocomplete="off" autocapitalize="none"></label>
       </div>
       <div class="address-preview">
-        <output for="mail-name mail-domain" id="address">your.name@example.com</output>
+        <output for="mail-name mail-domain" id="address" aria-label="Example email address">your.name@example.com</output>
         <span>Preview only. This doesn’t check availability or register an address.</span>
       </div>
       <div class="address-ideas support-faq">
-        <details>
-          <summary>Try another address idea</summary>
-          <p>Choose an idea to try it with your domain.</p>
-          <button type="button" value="your.name">your.name@example.com</button>
-          <button type="button" value="the.contractor">the.contractor@example.com</button>
-          <button type="button" value="owner">owner@example.com</button>
-          <button type="button" value="admin">admin@example.com</button>
-          <button type="button" value="dispatch">dispatch@example.com</button>
-          <button type="button" value="support">support@example.com</button>
-          <button type="button" value="accounts.payable">accounts.payable@example.com</button>
-        </details>
+        <div class="disclosure">
+          <h3 class="question">Try another address idea</h3>
+          <div class="answer">
+            <p>Choose an idea to try it with your domain.</p>
+            <button type="button" value="your.name">your.name@example.com</button>
+            <button type="button" value="the.contractor">the.contractor@example.com</button>
+            <button type="button" value="owner">owner@example.com</button>
+            <button type="button" value="admin">admin@example.com</button>
+            <button type="button" value="dispatch">dispatch@example.com</button>
+            <button type="button" value="support">support@example.com</button>
+            <button type="button" value="accounts.payable">accounts.payable@example.com</button>
+          </div>
+        </div>
       </div>
     </div>
   </section>
-  <section class="approach" id="setup">
+  <section class="approach" id="setup" aria-labelledby="setup-title">
     <div class="wrap">
-      <h2>One inbox, <span class="accent">$150 setup</span></h2>
+      <h2 id="setup-title">One inbox, <span class="accent">$150 setup</span></h2>
       <div class="grid">
         <article class="card"><h3>Choose an address</h3><p>Use your first name for personal replies or try “estimates” if customers often ask for a quote. We’ll pick an address that’s easy to say over the phone.</p></article>
         <article class="card"><h3>Connect your domain</h3><p>I’ll check where your mail goes now, help you verify your domain and connect it to Google. We’ll go over subscription costs together before you sign up.</p></article>
@@ -201,27 +208,52 @@
       <a class="text-link" href="/pricing#email">See email pricing and support options <span aria-hidden="true">→</span></a>
     </div>
   </section>
-  <section class="design-questions">
+  <section class="design-questions" aria-labelledby="design-questions-title">
     <div class="wrap">
-      <h2>Before you switch</h2>
+      <h2 id="design-questions-title">Before you switch</h2>
       <div class="support-faq">
-        <details><summary>Do I need a website first?</summary><p>No. You can use a domain for email before you have a website. If you need a domain, I’ll show you the registration cost and current renewal rate before you decide. Those costs are separate.</p></details>
-        <details><summary>What happens to the messages in my old inbox?</summary><p>Setting up a new inbox doesn’t move your old mail. If you want to bring messages and contacts over, I’ll check the old account with you and quote the transfer separately. Migration from one account starts at $150.</p></details>
-        <details><summary>Can two people have their own inboxes?</summary><p>Yes. Tell me who needs a separate sign-in and which addresses can go to the same inbox. I’ll explain the options and Google’s costs before quoting the extra setup.</p></details>
-        <details><summary>Do I need a monthly support plan?</summary><p>You’ll need a Google Workspace subscription. My $30 monthly support plan is optional. It covers up to 30 minutes for email and Google Business Profile help. You can uncheck it in the estimate.</p></details>
-        <details><summary>Can you help me get on Google Maps too?</summary><p>Yes. I offer <a href="/google-business-profile">Google Business Profile setup</a> for eligible businesses. The listing and your email account are separate services.</p></details>
+        <div class="disclosure">
+          <h3 class="question">Do I need a website first?</h3>
+          <div class="answer">
+            <p>No. You can use a domain for email before you have a website. If you need a domain, I’ll show you the registration cost and current renewal rate before you decide. Those costs are separate.</p>
+          </div>
+        </div>
+        <div class="disclosure">
+          <h3 class="question">What happens to the messages in my old inbox?</h3>
+          <div class="answer">
+            <p>Setting up a new inbox doesn’t move your old mail. If you want to bring messages and contacts over, I’ll check the old account with you and quote the transfer separately. Migration from one account starts at $150.</p>
+          </div>
+        </div>
+        <div class="disclosure">
+          <h3 class="question">Can two people have their own inboxes?</h3>
+          <div class="answer">
+            <p>Yes. Tell me who needs a separate sign-in and which addresses can go to the same inbox. I’ll explain the options and Google’s costs before quoting the extra setup.</p>
+          </div>
+        </div>
+        <div class="disclosure">
+          <h3 class="question">Do I need a monthly support plan?</h3>
+          <div class="answer">
+            <p>You’ll need a Google Workspace subscription. My $30 monthly support plan is optional. It covers up to 30 minutes for email and Google Business Profile help. You can uncheck it in the estimate.</p>
+          </div>
+        </div>
+        <div class="disclosure">
+          <h3 class="question">Can you help me get on Google Maps too?</h3>
+          <div class="answer">
+            <p>Yes. I offer <a href="/google-business-profile">Google Business Profile setup</a> for eligible businesses. The listing and your email account are separate services.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
-  <aside id="contact" class="closing"><div class="wrap"><h2>What would you like <span class="accent">your address to be?</span></h2>
+  <aside id="contact" class="closing" aria-labelledby="contact-title"><div class="wrap"><h2 id="contact-title">What would you like <span class="accent">your address to be?</span></h2>
     <div class="closing-actions call-options">
         <a class="btn primary" href="https://book.squareup.com/appointments/si50hyxos5qbli/location/LB9AQMAS12CYV/services/6EKV4YYJ7U57EAE4ZFHJQ6M7" rel="noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
           Request a free 15-minute call
         </a>
         <div class="direct-links">
-          <a href="mailto:clayton@claytronic.cloud"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
-          <a href="sms:+16615578669"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4V6a2 2 0 0 1 2-2Z"/><path d="M8 9h8m-8 4h5"/></svg>Text me</a>
+          <a href="mailto:clayton@claytronic.cloud"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
+          <a href="sms:+16615578669"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4V6a2 2 0 0 1 2-2Z"/><path d="M8 9h8m-8 4h5"/></svg>Text me</a>
         </div>
       </div>
   </div></aside>

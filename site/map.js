@@ -55,8 +55,9 @@
   }
   function update() {
     cancelAnimationFrame(frame);
-    canvas.hidden=replay.hidden=motion.matches;
-    if (motion.matches) return;
+    const paused = motion.matches || !surface.clientWidth || !surface.clientHeight;
+    canvas.hidden=replay.hidden=paused;
+    if (paused) return;
     prepare();
     if (finished) draw(performance.now());
     else if (active) play();

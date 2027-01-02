@@ -6,10 +6,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>One-Page Web Design in Bakersfield | Claytronic Cloud</title>
 <link rel="canonical" href="https://claytronic.cloud/bakersfield-web-design">
-<meta name="description" content="I build one-page websites for small businesses in Bakersfield. See two local projects, what $350 covers and how to request a free 15-minute call.">
+<meta name="description" content="I build one-page websites for Bakersfield small businesses for $350. No monthly maintenance plan required. Domain costs are separate. See local examples.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="One-Page Web Design in Bakersfield | Claytronic Cloud">
-<meta property="og:description" content="I build one-page websites for small businesses in Bakersfield. See two local projects, what $350 covers and how to request a free 15-minute call.">
+<meta property="og:description" content="I build one-page websites for Bakersfield small businesses for $350. No monthly maintenance plan required. Domain costs are separate. See local examples.">
 <meta property="og:site_name" content="Claytronic Cloud">
 <meta property="og:url" content="https://claytronic.cloud/bakersfield-web-design">
 <meta property="og:image" content="https://claytronic.cloud/assets/share-services.png">
@@ -25,7 +25,23 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebPage",
+      "@id": "https://claytronic.cloud/bakersfield-web-design#page",
+      "url": "https://claytronic.cloud/bakersfield-web-design",
+      "name": "One-Page Web Design in Bakersfield | Claytronic Cloud",
+      "publisher": {
+        "@id": "https://claytronic.cloud/#business"
+      },
+      "mainEntity": {
+        "@id": "https://claytronic.cloud/bakersfield-web-design#service"
+      },
+      "breadcrumb": {
+        "@id": "https://claytronic.cloud/bakersfield-web-design#breadcrumb"
+      }
+    },
+    {
       "@type": "Service",
+      "@id": "https://claytronic.cloud/bakersfield-web-design#service",
       "name": "One-page website design",
       "serviceType": "Web design",
       "url": "https://claytronic.cloud/bakersfield-web-design",
@@ -100,9 +116,14 @@
 <link rel="preload" as="font" href="/assets/fonts/dm-sans.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/interior.css">
+<link rel="stylesheet" href="/access.css">
+<script defer src="/access.js"></script>
 </head>
 <body id="top">
 
+<nav class="access-tools" aria-label="Page shortcuts">
+  <a href="#main">Skip to main content</a>
+</nav>
 <header class="site-header">
   <a class="brand" href="/" aria-label="Claytronic Cloud home">
     <img class="mark" src="/assets/favicon.svg" alt="">
@@ -122,7 +143,7 @@
     <a class="navlink menu-close" href="#top">Close menu</a>
   </nav>
   <a class="email-cta" href="mailto:Clayton@claytronic.cloud">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
     Email me
   </a>
 </header>
@@ -130,7 +151,7 @@
   <a href="/">Home</a><span aria-hidden="true">›</span><span aria-current="page">Bakersfield web design</span>
 </nav>
 
-<main class="about">
+<main id="main" tabindex="-1" class="about">
   <section class="wrap design-intro">
     <div class="design-heading">
       <p class="kicker">Web design in Bakersfield, CA</p>
@@ -145,17 +166,17 @@
       <p>We can talk by phone or sit down together here in Bakersfield. If you need a hand after launch, you can still call me.</p>
       <div class="design-actions call-options">
         <a class="btn primary" href="https://book.squareup.com/appointments/si50hyxos5qbli/location/LB9AQMAS12CYV/services/6EKV4YYJ7U57EAE4ZFHJQ6M7" rel="noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
           Request a free 15-minute call
         </a>
         <a href="#included">What does $350 cover?</a>
       </div>
     </div>
   </section>
-  <section class="approach" id="included">
+  <section class="approach" id="included" aria-labelledby="included-title">
     <div class="wrap">
-      <h2>What’s included for <span class="accent">$350</span></h2>
-      <p class="design-note">That’s a one-time price. Domain registration and provider fees are separate.</p>
+      <h2 id="included-title">One-page website, <span class="accent">$350</span></h2>
+      <p class="design-note">Trying to stay under $500? I charge $350 once to build and launch your site. With an $18 domain, for example, that’s $368 before any other provider fees. I’ll check the actual costs with you first.</p>
       <div class="grid">
         <article class="card">
           <h3>One mobile-friendly page</h3>
@@ -167,70 +188,90 @@
         </article>
         <article class="card">
           <h3>Getting your site online</h3>
-          <p>Once you’re happy with the page, I’ll connect your domain and publish it. If you need a domain, we’ll go over the cost together first.</p>
+          <p>Need a domain? We’ll look at the <a href="/pricing#fees">price and renewal rate</a> together. Once you’re happy with the page, I’ll connect your domain and publish it.</p>
         </article>
       </div>
       <a class="text-link" href="/pricing">Compare services and prices <span aria-hidden="true">→</span></a>
     </div>
   </section>
-  <section class="wrap design-examples" id="examples">
+  <section class="wrap design-examples" id="examples" aria-labelledby="examples-title">
     <p class="kicker">Bakersfield projects</p>
-    <h2>What do your customers <span class="accent">need first?</span></h2>
+    <h2 id="examples-title">Websites for contractors <span class="accent">and local services.</span></h2>
     <div class="example-pair">
       <article>
         <a href="https://trexplumbing.pro/">
           <span class="shot"><img src="/assets/portfolio/trex.jpg" width="1280" height="699" alt="T-Rex Plumbing’s call button at the top of the page" loading="lazy"></span>
           <h3>T-Rex Plumbing <span aria-hidden="true">→</span></h3>
         </a>
-        <p>When water’s leaking under the sink, you want to call a plumber right away. I put the phone number at the top so you can tap to call without scrolling.</p>
+        <p>I built this site for a Bakersfield plumbing contractor. I put call and text buttons up top for emergencies and before-and-after photos just below for homeowners planning a water heater replacement.</p>
       </article>
       <article>
         <a href="https://wcdetail.pro/">
           <span class="shot"><img src="/assets/portfolio/wcdetail.jpg" width="1280" height="699" alt="West Costa’s mobile detailing website" loading="lazy"></span>
           <h3>West Costa Mobile Detailing <span aria-hidden="true">→</span></h3>
         </a>
-        <p>Before you book a detail, you probably want to know what’s included. I laid out the packages and prices so you can compare them before requesting an appointment.</p>
+        <p>A sedan and a large SUV take different amounts of work. I added a price table by vehicle size so customers can check their starting price before requesting a detail.</p>
       </article>
     </div>
     <a class="text-link" href="/portfolio">Explore my Bakersfield projects <span aria-hidden="true">→</span></a>
   </section>
-  <section class="design-questions">
+  <section class="design-questions" id="questions" aria-labelledby="design-questions-title">
     <div class="wrap">
-      <h2>Before we start</h2>
+      <h2 id="design-questions-title">Before we start</h2>
       <div class="support-faq">
-        <details>
-          <summary>What should I have ready for our call?</summary>
-          <p>Just tell me about your business and the kind of work you’d like more of. If you already have a logo, photos or a website you like, we can look at those together. We can also meet in Bakersfield.</p>
-        </details>
-        <details>
-          <summary>Can I show where I work without posting my home address?</summary>
-          <p>Yes. If you travel to customers, we can list the neighborhoods and towns you serve instead. For example, a mobile detailer could list Bakersfield and the nearby communities they drive to.</p>
-        </details>
-        <details>
-          <summary>Do I need a monthly plan?</summary>
-          <p>No. You can ask for a quote when you need a change. Optional <a href="/pricing#care">website care</a> is $30 a month and covers up to 30 minutes of updates you request, like changing hours, swapping photos or checking links.</p>
-        </details>
-        <details open id="search-details">
-          <summary>What’s included in Google Search Setup?</summary>
-          <p>I build every site so search engines can read it. For a one-time <a href="/pricing#google-search">$150</a>, I’ll also update page titles, descriptions and structured business data to highlight what you do and where you work.</p>
-          <p>I’ll verify your site in Google Search Console, submit your sitemap and request indexing. After 30 days, I’ll check which pages Google has indexed and share what I find. Google decides whether and where your pages appear.</p>
-        </details>
-        <details>
-          <summary>Can you also set up my work email and Google listing?</summary>
-          <p>Yes. I quote <a href="/business-email">Google Workspace email</a> and <a href="/google-business-profile">Google Business Profile setup</a> separately from the website. You can <a href="/pricing">see individual prices and the bundle</a> before we talk.</p>
-        </details>
+        <div class="disclosure" id="maintenance">
+          <h3 class="question">Do I have to pay a monthly website maintenance fee?</h3>
+          <div class="answer">
+            <p>No. My $350 website comes with no required maintenance plan. You’ll still need to <a href="/pricing#fees">renew your domain</a> and pay any provider fees.</p>
+            <p>If you need an occasional change, I can quote it first. If you’d like help most months, <a href="/pricing#care">website care</a> is $30 a month for up to 30 minutes of requested updates.</p>
+          </div>
+        </div>
+        <div class="disclosure" id="business-setup">
+          <h3 class="question">Can you set up my website, business email and Google listing together?</h3>
+          <div class="answer">
+            <p>Yes. I can set up all three for <strong>$625</strong> without a support plan. That’s $350 for the website, $150 for <a href="/business-email">one Google Workspace inbox</a> and $125 to help set up your <a href="/google-business-profile">free Google Business Profile</a>.</p>
+            <p>With Workspace support, the bundle is <strong>$600 up front plus $30 a month</strong>. That gives you up to 30 minutes each month for email and listing help. Website care is separate.</p>
+            <p>Either way, you pay separately for your domain and Google Workspace subscription. <a href="/pricing#examples">Compare the first two years</a>.</p>
+          </div>
+        </div>
+        <div class="disclosure" id="one-page-fit">
+          <h3 class="question">Is one page enough for my business?</h3>
+          <div class="answer">
+            <p>Often, yes. If most callers ask what you do, where you work and how to get a quote, one page can answer all three. If customers need a detailed guide to each service, separate pages may work better.</p>
+            <p>See how I organized <a href="/portfolio#trex">plumbing jobs by service</a> and <a href="/portfolio#west-costa">detailing prices by vehicle size</a>.</p>
+          </div>
+        </div>
+        <div class="disclosure">
+          <h3 class="question">What should I have ready for our call?</h3>
+          <div class="answer">
+            <p>Just tell me about your business and the kind of work you’d like more of. If you already have a logo, photos or a website you like, we can look at those together. We can also meet in Bakersfield.</p>
+          </div>
+        </div>
+        <div class="disclosure">
+          <h3 class="question">Can I show where I work without posting my home address?</h3>
+          <div class="answer">
+            <p>Yes. If you travel to customers, we can list the neighborhoods and towns you serve instead. For example, a mobile detailer could list Bakersfield and the nearby communities they drive to.</p>
+          </div>
+        </div>
+        <div class="disclosure" id="search-details" data-open>
+          <h3 class="question">What’s included in Google Search Setup?</h3>
+          <div class="answer">
+            <p>I build every site so search engines can read it. For a one-time <a href="/pricing#google-search">$150</a>, I’ll also update page titles, descriptions and structured business data to highlight what you do and where you work.</p>
+            <p>I’ll verify your site in Google Search Console, submit your sitemap and request indexing. After 30 days, I’ll check which pages Google has indexed and share what I find. Google decides whether and where your pages appear.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
-  <aside id="contact" class="closing"><div class="wrap"><h2>Tell me about <span class="accent">your business.</span></h2>
+  <aside id="contact" class="closing" aria-labelledby="contact-title"><div class="wrap"><h2 id="contact-title">Tell me about <span class="accent">your business.</span></h2>
     <div class="closing-actions call-options">
         <a class="btn primary" href="https://book.squareup.com/appointments/si50hyxos5qbli/location/LB9AQMAS12CYV/services/6EKV4YYJ7U57EAE4ZFHJQ6M7" rel="noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
           Request a free 15-minute call
         </a>
         <div class="direct-links">
-          <a href="mailto:clayton@claytronic.cloud"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
-          <a href="sms:+16615578669"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4V6a2 2 0 0 1 2-2Z"/><path d="M8 9h8m-8 4h5"/></svg>Text me</a>
+          <a href="mailto:clayton@claytronic.cloud"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
+          <a href="sms:+16615578669"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4V6a2 2 0 0 1 2-2Z"/><path d="M8 9h8m-8 4h5"/></svg>Text me</a>
         </div>
       </div>
   </div></aside>

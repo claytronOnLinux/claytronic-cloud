@@ -67,9 +67,14 @@
 </script>
 <link rel="preload" as="font" href="/assets/fonts/dm-sans.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/access.css">
+<script defer src="/access.js"></script>
 </head>
 <body id="top">
 
+<nav class="access-tools" aria-label="Page shortcuts">
+  <a href="#main">Skip to main content</a>
+</nav>
 <header class="site-header">
   <a class="brand" href="#top" aria-label="Claytronic Cloud home">
     <img class="mark" src="/assets/favicon.svg" alt="">
@@ -89,31 +94,32 @@
     <a class="navlink menu-close" href="#top">Close menu</a>
   </nav>
   <a class="email-cta" href="mailto:Clayton@claytronic.cloud">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
     Email me
   </a>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
+<article aria-labelledby="hero-title">
 
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-inner">
       <div class="intro">
-        <a href="#contact" class="kicker location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.75"/></svg> Bakersfield, California</a>
+        <a href="#contact" class="kicker location"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.75"/></svg> Bakersfield, California</a>
         <h1 id="hero-title">Your local<br><span class="accent">tech person.</span></h1>
         <p class="owner-intro">I help small business owners get online. When you need a hand later, you can call the person who set it all up.</p>
       </div>
       <div class="intro-copy">
-        <ul class="intro-services">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.1m2.8 0h.1"/></svg>Mobile-friendly websites</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Business email and Google listings</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-3a9 9 0 0 1 18 0v5a5 5 0 0 1-5 5h-3"/><rect x="3" y="11" width="4" height="6" rx="1.5"/><rect x="17" y="11" width="4" height="6" rx="1.5"/></svg>IT setup and ongoing support</li>
+        <ul class="intro-services" role="list">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.1m2.8 0h.1"/></svg><p>Mobile-friendly websites</p></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><p>Business email and Google listings</p></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-3a9 9 0 0 1 18 0v5a5 5 0 0 1-5 5h-3"/><rect x="3" y="11" width="4" height="6" rx="1.5"/><rect x="17" y="11" width="4" height="6" rx="1.5"/></svg><p>IT setup and ongoing support</p></li>
         </ul>
         <p class="intro-summary">I set up websites, work email and Google listings for small businesses. When you need help later, you can call me.</p>
-        <div class="actions">
-          <a class="btn primary" href="#pricing">See services &amp; prices <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
-          <a class="text-link" href="#portfolio">See my work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
-        </div>
+        <nav class="actions" aria-label="Homepage sections">
+          <a class="btn primary" href="#pricing">See services &amp; prices <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+          <a class="text-link" href="#portfolio">See my work <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+        </nav>
       </div>
     </div>
   </section>
@@ -121,21 +127,21 @@
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div class="contact-copy">
       <div class="contact-heading">
-        <a class="meet-photo" href="/about" tabindex="-1" aria-hidden="true"><img class="portrait" src="/assets/clayton-winn.jpg" alt="" width="548" height="1280"></a>
+        <a class="meet-photo" href="/about" tabindex="-1" aria-label="About Clayton Winn"><img class="portrait" src="/assets/clayton-winn.jpg" alt="" width="548" height="1280"></a>
         <div>
           <h2 id="contact-title">Get in <span class="accent">touch</span></h2>
-          <a class="contact-name" href="/about">Meet Clayton Winn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+          <a class="contact-name" href="/about">Meet Clayton Winn <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
         </div>
       </div>
       <p>Choose a time for a quick call. I’ll confirm it and call you then. Prefer to meet in Bakersfield? Email or text me.</p>
       <div class="contact-actions call-options">
         <a class="btn primary" href="https://book.squareup.com/appointments/si50hyxos5qbli/location/LB9AQMAS12CYV/services/6EKV4YYJ7U57EAE4ZFHJQ6M7" rel="noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
           Request a free 15-minute call
         </a>
         <div class="direct-links">
-          <a href="mailto:clayton@claytronic.cloud"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
-          <a href="sms:+16615578669"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4V6a2 2 0 0 1 2-2Z"/><path d="M8 9h8m-8 4h5"/></svg>Text me</a>
+          <a href="mailto:clayton@claytronic.cloud"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
+          <a href="sms:+16615578669"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4V6a2 2 0 0 1 2-2Z"/><path d="M8 9h8m-8 4h5"/></svg>Text me</a>
         </div>
       </div>
     </div>
@@ -161,11 +167,11 @@
     <div class="pricing-head"><div>
     <p class="kicker">Small business services</p>
     <h2 id="pricing-title">What will it <span class="accent">cost?</span></h2></div>
-        <ul class="section-intro quote-steps">
-        <li>Pick what sounds helpful.</li>
-        <li>Let’s talk through what you need.</li>
-        <li>I’ll send you a quote to look over.</li>
-      </ul>
+        <ol class="section-intro quote-steps" role="list">
+        <li><p>Pick what sounds helpful.</p></li>
+        <li><p>Let’s talk through what you need.</p></li>
+        <li><p>I’ll send you a quote to look over.</p></li>
+      </ol>
     </div>
     <div class="pricing-layout">
       <div class="service-list">
@@ -173,88 +179,132 @@
           <div id="bundle-details">
             <h3>Get your business online</h3>
             <p>I’ll set up your website, Google Business Profile and work email. When a question comes up, you’ll know who to call.</p>
-            <strong>$600 setup <span>+ $30/month</span></strong>
+            <div><strong>$600 setup <span>+ $30/month</span></strong></div>
             <small>Save $25 on setup. The monthly fee includes up to 30 minutes of <a href="#care">Workspace support</a>. Website care is optional.</small>
           </div>
           <button type="button" id="bundle" aria-describedby="bundle-details" hidden>Choose bundle</button>
         </div>
         <h3>Pick individual services</h3>
-        <label class="choice website-choice">
-          <input type="checkbox" id="website" value="350">
-          <span><strong>One-page website</strong><small>Your services, photos and contact details on a phone-friendly site. Includes launch and one round of changes.</small></span>
-          <b>$350</b>
-        </label>
-        <a class="website-details" href="/bakersfield-web-design">What’s included in a one-page website?</a>
-        <label class="choice">
-          <input type="checkbox" id="profile" value="125">
-          <span><strong>Google Business Profile</strong><small>I’ll set up your free listing with your hours, service area and photos, and help with verification. Google decides when and where you appear.</small></span>
-          <b>$125</b>
-        </label>
-        <label class="choice website-choice" id="google-search">
-          <input type="checkbox" id="search-setup" value="150">
-          <span><strong>Google Search Setup</strong><small>Help customers find your website even if they don’t know your name. I’ll tailor your pages to local searches like “water heater repair in Bakersfield,” request indexing and check back after 30 days. Google decides whether and where you appear.</small></span>
-          <b>$150</b>
-        </label>
-        <a class="website-details" href="/bakersfield-web-design#search-details">What’s included in Google Search Setup?</a>
-        <label class="choice">
-          <input type="checkbox" id="email" value="150">
-          <span><strong>Business email</strong><small>One Google Workspace inbox at your domain, with two-step sign-in, account recovery and a test email. Google bills you separately for the subscription. Selecting email adds $30/month Workspace support to your estimate. You can uncheck it below.</small></span>
-          <b>$150</b>
-        </label>
+        <ul class="service-options" role="list">
+          <li>
+            <p class="service-row">
+              <label class="choice website-choice">
+                <input aria-labelledby="website-name website-price" aria-describedby="website-info" type="checkbox" id="website" value="350">
+                <strong id="website-name">One-page website</strong> <b id="website-price">$350</b>
+                <small id="website-info">Your services, photos and contact details on a phone-friendly site. Includes launch and one round of changes.</small>
+              </label>
+            </p>
+            <a class="website-details" href="/bakersfield-web-design">What’s included in a one-page website?</a>
+          </li>
+          <li>
+            <p class="service-row">
+              <label class="choice">
+                <input aria-labelledby="profile-name profile-price" aria-describedby="profile-info" type="checkbox" id="profile" value="125">
+                <strong id="profile-name">Google Business Profile</strong> <b id="profile-price">$125</b>
+                <small id="profile-info">I’ll set up your free listing with your hours, service area and photos, and help with verification. Google decides when and where you appear.</small>
+              </label>
+            </p>
+          </li>
+          <li>
+            <p class="service-row">
+              <label class="choice website-choice" id="google-search">
+                <input aria-labelledby="search-setup-name search-setup-price" aria-describedby="search-setup-info" type="checkbox" id="search-setup" value="150">
+                <strong id="search-setup-name">Google Search Setup</strong> <b id="search-setup-price">$150</b>
+                <small id="search-setup-info">Help customers find your website even if they don’t know your name. I’ll tailor your pages to local searches like “water heater repair in Bakersfield,” request indexing and check back after 30 days. Google decides whether and where you appear.</small>
+              </label>
+            </p>
+            <a class="website-details" href="/bakersfield-web-design#search-details">What’s included in Google Search Setup?</a>
+          </li>
+          <li>
+            <p class="service-row">
+              <label class="choice">
+                <input aria-labelledby="email-name email-price" aria-describedby="email-info" type="checkbox" id="email" value="150">
+                <strong id="email-name">Business email</strong> <b id="email-price">$150</b>
+                <small id="email-info">One Google Workspace inbox at your domain, with two-step sign-in, account recovery and a test email. Google bills you separately for the subscription. Selecting email adds $30/month Workspace support to your estimate. You can uncheck it below.</small>
+              </label>
+            </p>
+          </li>
+        </ul>
         <h3 id="care">Optional monthly support</h3>
         <p class="care-intro">Have a quick question? <a href="#contact">Email or text me</a>. If I can answer it on the spot, it’s free. A plan covers my time when I need to look into a problem or make a small change.</p>
-        <label class="choice">
-          <input type="checkbox" id="support" value="30">
-          <span><strong>Workspace support</strong><small>Up to 30 minutes a month for work email and your Google Business Profile. I can troubleshoot missing email or update your hours on Google.</small></span>
-          <b>$30/mo</b>
-        </label>
-        <label class="choice">
-          <input type="checkbox" id="care-site" value="30">
-          <span><strong>Website care</strong><small>Up to 30 minutes a month for changes you request, like updating hours, swapping photos, editing text or checking links.</small></span>
-          <b>$30/mo</b>
-        </label>
+        <ul class="service-options" role="list">
+          <li>
+            <p class="service-row">
+              <label class="choice">
+                <input aria-labelledby="support-name support-price" aria-describedby="support-info" type="checkbox" id="support" value="30">
+                <strong id="support-name">Workspace support</strong> <b id="support-price">$30/mo</b>
+                <small id="support-info">Up to 30 minutes a month for work email and your Google Business Profile. I can troubleshoot missing email or update your hours on Google.</small>
+              </label>
+            </p>
+          </li>
+          <li>
+            <p class="service-row">
+              <label class="choice">
+                <input aria-labelledby="care-site-name care-site-price" aria-describedby="care-site-info" type="checkbox" id="care-site" value="30">
+                <strong id="care-site-name">Website care</strong> <b id="care-site-price">$30/mo</b>
+                <small id="care-site-info">Up to 30 minutes a month for changes you request, like updating hours, swapping photos, editing text or checking links.</small>
+              </label>
+            </p>
+          </li>
+        </ul>
         <div class="combined-plan">
-          <div><strong>Both plans for $50/month</strong><small>Save $10 each month. You get 30 minutes for each service.</small></div>
-          <button type="button" id="both" hidden>Choose both</button>
+          <div id="both-details"><p><strong>Both plans for $50/month</strong></p> <small>Save $10 each month. You get 30 minutes for each service.</small></div>
+          <button type="button" id="both" aria-describedby="both-details" hidden>Choose both</button>
         </div>
         <p class="care-note">I’ll always ask before doing work that costs extra.</p>
         <div class="support-faq">
-          <details>
-            <summary>How do the 30 minutes work?</summary>
-            <p>Say you need to change your hours on Google. If I can tell you where to click, that’s free. If I spend 10 minutes updating them for you, that uses 10 of your 30 minutes. You still have 20 minutes for the rest of the month.</p>
-            <p>Time spent checking an issue, researching an answer or testing a fix counts too. Unused time doesn’t roll over. With both plans, you have a separate 30 minutes for each service.</p>
-          </details>
-          <details>
-            <summary>When would I pay extra?</summary>
-            <p>If you run out of minutes, I’ll pause and ask before continuing. I quote bigger jobs, like moving an entire inbox, separately even if you have time left. I’ll wait for your OK on the price before starting.</p>
-            <p>No plan? You can still ask for help. I’ll let you know what it would cost first.</p>
-          </details>
-          <details>
-            <summary>How do I sign up or cancel?</summary>
-            <p>Checking a box here only changes your estimate. You decide whether to sign up after we talk. You can <a href="mailto:Clayton@claytronic.cloud?subject=Cancel%20monthly%20support">email me to cancel</a> anytime. You keep your setup discount.</p>
-            <p>Google bills you separately for your work email. Canceling my support won’t cancel your Google subscription.</p>
-          </details>
+          <div class="disclosure">
+            <h4 class="question">How do the 30 minutes work?</h4>
+            <div class="answer">
+              <p>Say you need to change your hours on Google. If I can tell you where to click, that’s free. If I spend 10 minutes updating them for you, that uses 10 of your 30 minutes. You still have 20 minutes for the rest of the month.</p>
+              <p>Time spent checking an issue, researching an answer or testing a fix counts too. Unused time doesn’t roll over. With both plans, you have a separate 30 minutes for each service.</p>
+            </div>
+          </div>
+          <div class="disclosure">
+            <h4 class="question">When would I pay extra?</h4>
+            <div class="answer">
+              <p>If you run out of minutes, I’ll pause and ask before continuing. I quote bigger jobs, like moving an entire inbox, separately even if you have time left. I’ll wait for your OK on the price before starting.</p>
+              <p>No plan? You can still ask for help. I’ll let you know what it would cost first.</p>
+            </div>
+          </div>
+          <div class="disclosure">
+            <h4 class="question">How do I sign up or cancel?</h4>
+            <div class="answer">
+              <p>Checking a box here only changes your estimate. You decide whether to sign up after we talk. You can <a href="mailto:Clayton@claytronic.cloud?subject=Cancel%20monthly%20support">email me to cancel</a> anytime. You keep your setup discount.</p>
+              <p>Google bills you separately for your work email. Canceling my support won’t cancel your Google subscription.</p>
+            </div>
+          </div>
         </div>
         <a class="jump" href="#estimate" hidden>View estimate ↓</a>
         <h3>One-time help</h3>
-        <label class="choice">
-          <input type="checkbox" id="migration" value="150">
-          <span><strong>Move email and contacts</strong><small>Transfer from one account. I’ll check how much needs to move before quoting.</small></span>
-          <b>From $150</b>
-        </label>
-        <label class="choice">
-          <input type="checkbox" id="hourly" value="60">
-          <span><strong>Website changes &amp; IT help</strong><small>Help as needed with website edits, Wi-Fi, equipment, payment systems and troubleshooting. One hour minimum for changes, two for new projects.</small></span>
-          <b>$60/hr</b>
-        </label>
+        <ul class="service-options" role="list">
+          <li>
+            <p class="service-row">
+              <label class="choice">
+                <input aria-labelledby="migration-name migration-price" aria-describedby="migration-info" type="checkbox" id="migration" value="150">
+                <strong id="migration-name">Move email and contacts</strong> <b id="migration-price">From $150</b>
+                <small id="migration-info">Transfer from one account. I’ll check how much needs to move before quoting.</small>
+              </label>
+            </p>
+          </li>
+          <li>
+            <p class="service-row">
+              <label class="choice">
+                <input aria-labelledby="hourly-name hourly-price" aria-describedby="hourly-info" type="checkbox" id="hourly" value="60">
+                <strong id="hourly-name">Website changes &amp; IT help</strong> <b id="hourly-price">$60/hr</b>
+                <small id="hourly-info">Help as needed with website edits, Wi-Fi, equipment, payment systems and troubleshooting. One hour minimum for changes, two for new projects.</small>
+              </label>
+            </p>
+          </li>
+        </ul>
       </div>
-      <aside id="estimate" class="estimate" aria-label="Planning estimate">
-        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-3.5-2-3.5 2-3.5-2L5 21V4a1 1 0 0 1 1-1Z M9 8h6M9 12h4"/></svg> Planning estimate</h3>
-        <div id="total" aria-live="polite" aria-atomic="true">
+      <aside tabindex="-1" id="estimate" class="estimate" aria-label="Planning estimate">
+        <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-3.5-2-3.5 2-3.5-2L5 21V4a1 1 0 0 1 1-1Z M9 8h6M9 12h4"/></svg> Planning estimate</h3>
+        <div id="total" role="status" aria-atomic="true" aria-label="Estimate totals">
           <p>Select services to see your costs here.</p>
         </div>
         <p>Domain registration and provider fees are separate. Only a quote I personally send after we talk confirms the scope and price.</p>
-        <a id="request" class="btn primary" href="mailto:Clayton@claytronic.cloud?subject=Project%20inquiry">Request a conversation <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        <a id="request" class="btn primary" href="mailto:Clayton@claytronic.cloud?subject=Project%20inquiry">Request a conversation <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
         <button type="button" id="copy" hidden>Copy email draft</button>
         <small id="copy-status" role="status"></small>
         <small>Open the draft in your email app or copy it into a message to <a href="mailto:Clayton@claytronic.cloud">Clayton@claytronic.cloud</a>. Fill in the brackets and send when ready. This won’t book work or commit you to pay.</small>
@@ -270,14 +320,14 @@
     <div class="projects">
 
       <article class="project">
-        <a class="shot" href="https://wcdetail.pro/" target="_blank" rel="noopener noreferrer">
+        <a class="shot" aria-label="Visit West Costa Mobile Detailing (opens in a new tab)" href="https://wcdetail.pro/" target="_blank" rel="noopener noreferrer">
           <img src="assets/portfolio/wcdetail.jpg" alt="Screenshot of the West Costa Mobile Detailing website hero: a dark car on a driveway with a red call-to-action button" loading="lazy" decoding="async" width="1280" height="699">
         </a>
         <div class="info">
           <h3>West Costa Mobile Detailing</h3>
-          <a class="url" href="https://wcdetail.pro/" target="_blank" rel="noopener noreferrer">
+          <a class="url" aria-label="wcdetail.pro (opens in a new tab)" href="https://wcdetail.pro/" target="_blank" rel="noopener noreferrer">
             wcdetail.pro
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
           </a>
           <p>Full-service mobile and in-shop auto detailing in Bakersfield. Package pricing, service guides, photo galleries, customer reviews, and an online request form that turns browsers into bookings.</p>
           <p class="stack">Multi-section layout · self-hosted fonts · search-engine structured data · mobile-first</p>
@@ -285,14 +335,14 @@
       </article>
 
       <article class="project">
-        <a class="shot" href="https://trexplumbing.pro/" target="_blank" rel="noopener noreferrer">
+        <a class="shot" aria-label="Visit T-Rex Plumbing (opens in a new tab)" href="https://trexplumbing.pro/" target="_blank" rel="noopener noreferrer">
           <img src="assets/portfolio/trex.jpg" alt="Screenshot of the T-Rex Plumbing website hero: bold white and red type on a dark background with a phone number button" loading="lazy" decoding="async" width="1280" height="699">
         </a>
         <div class="info">
           <h3>T-Rex Plumbing</h3>
-          <a class="url" href="https://trexplumbing.pro/" target="_blank" rel="noopener noreferrer">
+          <a class="url" aria-label="trexplumbing.pro (opens in a new tab)" href="https://trexplumbing.pro/" target="_blank" rel="noopener noreferrer">
             trexplumbing.pro
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
           </a>
           <p>A licensed plumber's site built around the phone: tap-to-call front and center, a before-and-after project slider that sells the work, service galleries, and customer reviews.</p>
           <p class="stack">Minimal single page · dark theme · before/after comparison · tap-to-call &amp; SMS</p>
@@ -300,14 +350,14 @@
       </article>
 
       <article class="project">
-        <a class="shot" href="https://westchestergardens.claytronic.cloud/" target="_blank" rel="noopener noreferrer">
+        <a class="shot" aria-label="Visit Westchester Gardens HOA (opens in a new tab)" href="https://westchestergardens.claytronic.cloud/" target="_blank" rel="noopener noreferrer">
           <img src="assets/portfolio/westchester.jpg" alt="Screenshot of the Westchester Gardens HOA website hero: a calm green panel with serif type beside a photo of the community buildings" loading="lazy" decoding="async" width="1280" height="699">
         </a>
         <div class="info">
           <h3>Westchester Gardens HOA</h3>
-          <a class="url" href="https://westchestergardens.claytronic.cloud/" target="_blank" rel="noopener noreferrer">
+          <a class="url" aria-label="westchestergardens.claytronic.cloud (opens in a new tab)" href="https://westchestergardens.claytronic.cloud/" target="_blank" rel="noopener noreferrer">
             westchestergardens.claytronic.cloud
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
           </a>
           <p>A homeowners association site for a Bakersfield condo community: resident services, community news, a CC&amp;R and document library, and a resident guide — information residents actually need, in a calm, readable layout.</p>
           <p class="stack">Document library · resident guide · community news · light editorial theme</p>
@@ -323,29 +373,19 @@
     <div class="grid">
 
       <article class="card">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="3" y="4" width="18" height="12" rx="2"/>
-          <path d="M7 20h10M12 16v4"/>
-          <path d="m8.5 9 2 2-2 2m4 0h3" />
-        </svg>
+        <span class="icon icon-systems" aria-hidden="true"></span>
         <h3>Systems</h3>
         <p>Servers, storage, backups, and monitoring — kept patched, observed, and documented so surprises stay rare.</p>
       </article>
 
       <article class="card">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="m8 6-5 6 5 6m8-12 5 6-5 6"/>
-        </svg>
+        <span class="icon icon-automation" aria-hidden="true"></span>
         <h3>Automation</h3>
         <p>Scripts, schedulers, and glue that remove the repetitive work from day-to-day operations.</p>
       </article>
 
       <article class="card">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="7" y="7" width="10" height="10" rx="2"/>
-          <rect x="10.5" y="10.5" width="3" height="3"/>
-          <path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/>
-        </svg>
+        <span class="icon icon-local-ai" aria-hidden="true"></span>
         <h3>Local AI</h3>
         <p>Spec'ing out the right hardware for your needs — Macs, mini PCs, GPUs — and setting up the harness to run models locally.</p>
       </article>
@@ -358,16 +398,17 @@
       <h2 id="closing-title">Have a project <span class="accent">in mind?</span></h2>
       <div class="closing-actions call-options">
         <a class="btn primary" href="https://book.squareup.com/appointments/si50hyxos5qbli/location/LB9AQMAS12CYV/services/6EKV4YYJ7U57EAE4ZFHJQ6M7" rel="noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
           Request a free 15-minute call
         </a>
         <div class="direct-links">
-          <a href="mailto:clayton@claytronic.cloud"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
-          <a href="sms:+16615578669"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4V6a2 2 0 0 1 2-2Z"/><path d="M8 9h8m-8 4h5"/></svg>Text me</a>
+          <a href="mailto:clayton@claytronic.cloud"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
+          <a href="sms:+16615578669"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4V6a2 2 0 0 1 2-2Z"/><path d="M8 9h8m-8 4h5"/></svg>Text me</a>
         </div>
       </div>
     </div>
   </aside>
+</article>
 </main>
 
 <footer class="site-footer">

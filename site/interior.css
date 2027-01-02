@@ -3,7 +3,7 @@
 .trail a { display:inline-flex;align-items:center;min-height:36px;color:var(--glow);text-decoration:none;font-weight:600 }
 .trail a:hover { text-decoration:underline }
 .trail [aria-hidden] { color:#94aaa7;font-size:1.22rem }
-.trail + main > :is(.bio,.design-intro,.work-intro,.price-heading,.service-lead) { padding-top:clamp(20px,2.6vw,42px) }
+.trail + main > :is(.bio,.design-intro,.service-lead), .trail + main > article > :is(.price-heading,.work-intro) { padding-top:clamp(20px,2.6vw,42px) }
 .updates-body { background:white;padding:clamp(36px,5vw,68px) 0;margin-top:20px }
 .updates-page { margin:0 auto }
 .updates-page p a { display:inline;margin:0 }
@@ -26,11 +26,10 @@
 .example-note { font-size:.95rem;max-width:88ch }
 .example-note strong { color:white }
 .case-note { margin:20px 0 6px;border-block:1px solid #c5d7d4 }
-.case-note summary { display:flex;gap:14px;align-items:center;justify-content:space-between;list-style:none;cursor:pointer;font-weight:650;font-size:.98rem;line-height:1.4;padding:14px 0 }
-.case-note summary::-webkit-details-marker { display:none }
-.case-note summary::after { content:"+";color:var(--accent);font-size:1.32rem;line-height:1 }
-.case-note[open] summary::after { content:"−" }
-.case-note summary:hover,.case-note[open] summary { color:var(--accent) }
+.case-note .question { letter-spacing:normal;display:flex;gap:14px;align-items:center;justify-content:space-between;list-style:none;cursor:pointer;font-weight:650;font-size:.98rem;line-height:1.4;padding:14px 0 }
+.case-note .question::after { content:"+";color:var(--accent);font-size:1.32rem;line-height:1 }
+.case-note.is-open .question::after { content:"−" }
+.case-note .question:hover,.case-note.is-open .question { color:var(--accent) }
 .story .case-note p { margin-top:0 }
 .case-note a { margin:12px 0 18px }
 @media(max-width:850px) {

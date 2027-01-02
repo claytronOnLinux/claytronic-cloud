@@ -1,0 +1,46 @@
+/* Keep shortcuts first in the tab order, without reserving page space. */
+[hidden] { display:none!important }
+.access-tools {
+  display:flex; flex-wrap:wrap; gap:.25rem 1rem; align-items:center;
+  font:600 1rem/1.4 system-ui,sans-serif; color:#fff; background:#15191d;
+}
+.access-tools :is(a,button,summary) {
+  cursor:pointer; padding:.65rem .25rem; color:inherit; font:inherit; text-align:left;
+  background:transparent; border:0; text-decoration:underline; text-underline-offset:4px;
+}
+.access-tools summary { text-decoration:none }
+.access-tools ul { margin:0; padding-left:1.25rem }
+.access-tools details[open] { flex-basis:100% }
+.access-tools {
+  position:fixed; top:.5rem; left:.5rem; z-index:100; padding:.5rem 1rem;
+  max-width:calc(100% - 1rem); max-height:85vh; overflow:auto;
+  border-radius:.75rem; box-shadow:0 4px 24px #0004;
+}
+.access-tools:not(:focus-within) {
+  clip-path:inset(50%); width:1px; height:1px; overflow:hidden; padding:0; white-space:nowrap;
+}
+/* A two-tone ring remains distinct on light, dark and mint surfaces. */
+html body :focus-visible {
+  outline:3px solid #064e48; outline-offset:2px; box-shadow:0 0 0 6px white;
+}
+html body :is(.access-tools,#top .site-header,#top .site-footer) :focus-visible,
+html body .replay:focus-visible { outline-color:#7ce9da; box-shadow:0 0 0 6px #143d39 }
+html body .replay:focus-visible { outline-offset:-5px; box-shadow:none }
+html body main:focus { outline:none; box-shadow:none }
+html body main:focus-visible h1 { text-decoration:underline; text-underline-offset:.15em }
+html body .access-tools :focus-visible { outline-offset:0 }
+html body :is(h2,h3)[tabindex="-1"]:focus { outline-offset:3px; scroll-margin-top:1rem }
+html:has(:focus-visible) { scroll-behavior:auto }
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after { animation:none!important; transition:none!important; scroll-behavior:auto!important }
+}
+@media(forced-colors:active) {
+  html body :focus-visible { outline:3px solid Highlight!important; box-shadow:none!important }
+  .choice input:checked::before { display:none }
+}
+/* Keep focused controls clear of the sticky mobile estimate shortcut. */
+@media (max-width:850px) {
+  .pricing .service-list:has(:focus-visible) .jump:not(:focus-visible) {
+    position:static;
+  }
+}

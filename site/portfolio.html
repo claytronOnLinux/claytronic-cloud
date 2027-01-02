@@ -91,9 +91,14 @@
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/services.css">
 <link rel="stylesheet" href="/interior.css">
+<link rel="stylesheet" href="/access.css">
+<script defer src="/access.js"></script>
 </head>
 <body id="top">
 
+<nav class="access-tools" aria-label="Page shortcuts">
+  <a href="#main">Skip to main content</a>
+</nav>
 <header class="site-header">
   <a class="brand" href="/" aria-label="Claytronic Cloud home">
     <img class="mark" src="/assets/favicon.svg" alt="">
@@ -113,7 +118,7 @@
     <a class="navlink menu-close" href="#top">Close menu</a>
   </nav>
   <a class="email-cta" href="mailto:Clayton@claytronic.cloud">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
     Email me
   </a>
 </header>
@@ -121,85 +126,86 @@
   <a href="/">Home</a><span aria-hidden="true">›</span><span aria-current="page">Portfolio</span>
 </nav>
 
-<main class="services portfolio">
+<main id="main" tabindex="-1" class="services portfolio">
+<article aria-labelledby="projects-title">
   <section class="wrap work-intro">
     <p class="kicker">Web design portfolio · Bakersfield, CA</p>
-    <h1>Websites I’ve built <span class="accent">here in Bakersfield.</span></h1>
+    <h1 id="projects-title">Websites I’ve built <span class="accent">here in Bakersfield.</span></h1>
     <p class="service-copy">A plumbing customer needs a phone number. A car owner wants to compare packages. Here’s how those everyday decisions shaped three local websites.</p>
     <nav class="project-index" aria-label="Jump to a project">
       <a href="#trex">T-Rex Plumbing</a><a href="#west-costa">West Costa</a><a href="#westchester">Westchester Gardens</a>
     </nav>
   </section>
   <div class="showcase">
-    <article id="trex" class="wrap story">
+    <section id="trex" class="wrap story" aria-labelledby="trex-title">
       <a class="shot" href="https://trexplumbing.pro/" aria-label="Visit T-Rex Plumbing">
         <img src="/assets/portfolio/trex.jpg" width="1280" height="699" fetchpriority="high" alt="A call button above the plumbing services on the T-Rex Plumbing homepage">
       </a>
-      <div>
-        <p class="kicker">Plumbing</p>
-        <h2>T-Rex Plumbing</h2>
-<h3>Call now or see the work first</h3>
-        <p>A homeowner with a leaking water heater wants to reach Brandon right away. Someone planning a replacement may want to see a finished installation first.</p>
-        <p>I put the number in the header and gave people a choice to call or text at the top of the page. Right below that, they can compare a water heater before and after replacement.</p>
-        <details class="case-note">
-          <summary>How the service photos work</summary>
+      <p class="kicker">Plumbing</p>
+      <h2 id="trex-title">T-Rex Plumbing</h2>
+      <h3>Call now or see the work first</h3>
+      <p>A homeowner with a leaking water heater wants to reach Brandon right away. Someone planning a replacement may want to see a finished installation first.</p>
+      <p>I put the number in the header and gave people a choice to call or text at the top of the page. Right below that, they can compare a water heater before and after replacement.</p>
+      <div class="disclosure case-note">
+        <h4 class="question">How the service photos work</h4>
+        <div class="answer">
           <p>I grouped photos by job. A homeowner can open the water heater photos without sorting through drain cleaning or whole-house repiping. If they want a second opinion on the work, the page also links to customer reviews on Yelp.</p>
           <a href="https://trexplumbing.pro/#services">Browse the six plumbing services</a>
-        </details>
-        <a class="text-link" href="https://trexplumbing.pro/">Visit T-Rex Plumbing <span aria-hidden="true">→</span></a>
+        </div>
       </div>
-    </article>
-    <article id="west-costa" class="wrap story">
+      <a class="text-link" href="https://trexplumbing.pro/">Visit T-Rex Plumbing <span aria-hidden="true">→</span></a>
+    </section>
+    <section id="west-costa" class="wrap story" aria-labelledby="west-costa-title">
       <a class="shot" href="https://wcdetail.pro/" aria-label="Visit West Costa Mobile Detailing">
         <img src="/assets/portfolio/wcdetail.jpg" width="1280" height="699" loading="lazy" alt="West Costa’s car detailing homepage with a link to its packages">
       </a>
-      <div>
-        <p class="kicker">Auto detailing</p>
-        <h2>West Costa Mobile Detailing</h2>
-        <h3>What would it cost for my car?</h3>
-        <p>A sedan and a large SUV can take different amounts of work. A single starting price leaves out a detail that matters to someone comparing packages.</p>
-        <p>I put a vehicle-size price table in the first-time detail package. A first-time customer can check the wash, vacuuming and interior work included, then find the starting price for their vehicle.</p>
-        <details class="case-note">
-          <summary>From comparing packages to asking Saul</summary>
+      <p class="kicker">Auto detailing</p>
+      <h2 id="west-costa-title">West Costa Mobile Detailing</h2>
+      <h3>What would it cost for my car?</h3>
+      <p>A sedan and a large SUV can take different amounts of work. A single starting price leaves out a detail that matters to someone comparing packages.</p>
+      <p>I put a vehicle-size price table in the first-time detail package. A first-time customer can check the wash, vacuuming and interior work included, then find the starting price for their vehicle.</p>
+      <div class="disclosure case-note">
+        <h4 class="question">From comparing packages to asking Saul</h4>
+        <div class="answer">
           <p>Visitors can filter the choices by mobile service, detailing or paint care. For a routine wash they can select a package. For a more involved job, a separate paint correction guide explains the process before they contact Saul.</p>
           <a href="https://wcdetail.pro/#packages">Compare the detailing packages</a>
-        </details>
-        <a class="text-link" href="https://wcdetail.pro/">Visit West Costa <span aria-hidden="true">→</span></a>
+        </div>
       </div>
-    </article>
-    <article id="westchester" class="wrap story">
+      <a class="text-link" href="https://wcdetail.pro/">Visit West Costa <span aria-hidden="true">→</span></a>
+    </section>
+    <section id="westchester" class="wrap story" aria-labelledby="westchester-title">
       <a class="shot" href="https://westchestergardens.claytronic.cloud/" aria-label="Visit Westchester Gardens HOA">
         <img src="/assets/portfolio/westchester.jpg" width="1280" height="699" loading="lazy" alt="Westchester Gardens resident website with the community buildings beside the welcome message">
       </a>
-      <div>
-        <p class="kicker">Community association</p>
-        <h2>Westchester Gardens HOA</h2>
-        <h3>Keep the resident guide easy to find</h3>
-        <p>Someone moving in may need the community guidelines. A longtime resident may only want the next meeting date. Those two kinds of information change at very different rates.</p>
-        <p>I gave resident services four permanent links for news and meetings, the resident guide, community guidelines and governing documents. Dated announcements sit in their own section.</p>
-        <details class="case-note">
-          <summary>Where residents find the official rules</summary>
+      <p class="kicker">Community association</p>
+      <h2 id="westchester-title">Westchester Gardens HOA</h2>
+      <h3>Keep the resident guide easy to find</h3>
+      <p>Someone moving in may need the community guidelines. A longtime resident may only want the next meeting date. Those two kinds of information change at very different rates.</p>
+      <p>I gave resident services four permanent links for news and meetings, the resident guide, community guidelines and governing documents. Dated announcements sit in their own section.</p>
+      <div class="disclosure case-note">
+        <h4 class="question">Where residents find the official rules</h4>
+        <div class="answer">
           <p>A plain-language guide helps residents get oriented. When they need the exact wording of a rule, they can go straight to the governing documents for the CC&amp;Rs and bylaws. A new meeting notice never pushes those links down a news feed.</p>
           <a href="https://westchestergardens.claytronic.cloud/#resources">Explore resident services</a>
-        </details>
-        <a class="text-link" href="https://westchestergardens.claytronic.cloud/">Visit Westchester Gardens <span aria-hidden="true">→</span></a>
+        </div>
       </div>
-    </article>
+      <a class="text-link" href="https://westchestergardens.claytronic.cloud/">Visit Westchester Gardens <span aria-hidden="true">→</span></a>
+    </section>
   </div>
-  <section class="wrap project-next">
-    <h2>What would work <span class="accent">for you?</span></h2>
+  <section class="wrap project-next" aria-labelledby="project-next-title">
+    <h2 id="project-next-title">What would work <span class="accent">for you?</span></h2>
     <p>A <a href="/bakersfield-web-design">one-page website</a> is $350. It includes your services, photos and contact details, one round of changes and launch. If you’d like something extra from these examples, like a custom request form, I’ll quote it before we start. Domain and provider fees are separate.</p>
     <a class="text-link" href="/pricing">Build a planning estimate <span aria-hidden="true">→</span></a>
   </section>
-  <aside id="contact" class="closing"><div class="wrap"><h2>Have a project <span class="accent">in mind?</span></h2>
+  <aside id="contact" class="closing" aria-labelledby="contact-title"><div class="wrap"><h2 id="contact-title">Have a project <span class="accent">in mind?</span></h2>
     <div class="closing-actions call-options">
         <a class="btn primary" href="https://book.squareup.com/appointments/si50hyxos5qbli/location/LB9AQMAS12CYV/services/6EKV4YYJ7U57EAE4ZFHJQ6M7" rel="noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
           Request a free 15-minute call
         </a>
         <div class="direct-links">
-          <a href="mailto:clayton@claytronic.cloud"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
-          <a href="sms:+16615578669"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4V6a2 2 0 0 1 2-2Z"/><path d="M8 9h8m-8 4h5"/></svg>Text me</a>
+          <a href="mailto:clayton@claytronic.cloud"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
+          <a href="sms:+16615578669"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4V6a2 2 0 0 1 2-2Z"/><path d="M8 9h8m-8 4h5"/></svg>Text me</a>
         </div>
       </div>
   </div></aside>
@@ -209,6 +215,7 @@
     <a href="/google-business-profile">Google Business Profile</a>
     <a href="/pricing">Pricing</a>
   </nav>
+</article>
 </main>
 <footer class="site-footer">
   <span>© 2026 Clayton Winn</span>

@@ -91,19 +91,21 @@ function update() {
   const monthly = price ? '$' + price + '/mo' : '';
   if (monthly) rows.push([plan, monthly]);
   if (has('hourly')) rows.push(['Time quoted separately', '$60/hr']);
-  total.replaceChildren();
+  const totals = document.createDocumentFragment();
   if (!rows.length) {
     const intro = document.createElement('p');
     intro.textContent = 'Select services to see your costs here.';
-    total.append(intro);
+    totals.append(intro);
   }
   for (const [label, cost] of rows) {
     const line = document.createElement('div');
     const amount = document.createElement('b');
     amount.textContent = cost;
-    line.append(label, amount);
-    total.append(line);
+    line.append(label + ' ', amount);
+    totals.append(line);
   }
+  // Announce a complete estimate once, after all the services have been applied.
+  total.replaceChildren(totals);
   message = buildMessage(selected, rows, bundled);
   request.href = 'mailto:' + address + '?subject=Project%20conversation%20request&body=' + encodeURIComponent(message.replaceAll('\n', '\r\n'));
   const jump = document.querySelector('.jump');

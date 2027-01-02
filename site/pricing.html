@@ -91,9 +91,14 @@
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/services.css">
 <link rel="stylesheet" href="/interior.css">
+<link rel="stylesheet" href="/access.css">
+<script defer src="/access.js"></script>
 </head>
 <body id="top">
 
+<nav class="access-tools" aria-label="Page shortcuts">
+  <a href="#main">Skip to main content</a>
+</nav>
 <header class="site-header">
   <a class="brand" href="/" aria-label="Claytronic Cloud home">
     <img class="mark" src="/assets/favicon.svg" alt="">
@@ -113,7 +118,7 @@
     <a class="navlink menu-close" href="#top">Close menu</a>
   </nav>
   <a class="email-cta" href="mailto:Clayton@claytronic.cloud">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
     Email me
   </a>
 </header>
@@ -121,11 +126,12 @@
   <a href="/">Home</a><span aria-hidden="true">›</span><span aria-current="page">Pricing</span>
 </nav>
 
-<main class="services pricing">
+<main id="main" tabindex="-1" class="services pricing">
+<article aria-labelledby="plan-title">
   <section class="wrap price-heading">
     <div>
       <p class="kicker">Bakersfield small business services</p>
-      <h1>Build your <span class="accent">estimate.</span></h1>
+      <h1 id="plan-title">Build your <span class="accent">estimate.</span></h1>
       <p class="service-copy">Choose the work you need or see what a new contractor might spend in the first two years. I’ll confirm the price with you before we start.</p>
     </div>
     <div class="price-shortcuts">
@@ -141,91 +147,135 @@
           <div id="bundle-details">
             <h2>Get your business online</h2>
             <p>Start with a one-page site, a Google Business Profile and one business inbox. I’ll be here for email and listing questions after launch.</p>
-            <strong>$600 setup <span>+ $30/month</span></strong>
+            <div><strong>$600 setup <span>+ $30/month</span></strong></div>
             <small>The bundle takes $25 off setup and includes <a href="#care">Workspace support</a> for up to 30 minutes each month. You can add website care separately.</small>
             <p class="extras">You pay separately for your domain and Google’s email subscription. <a href="#fees">See how billing works</a>.</p>
           </div>
           <button type="button" id="bundle" aria-describedby="bundle-details" hidden>Choose bundle</button>
         </div>
         <h2>Pick individual services</h2>
-        <label class="choice website-choice">
-          <input type="checkbox" id="website" value="350">
-          <span><strong>One-page website</strong><small>Give customers a place to see your work and call from a phone. I’ll put your services, photos and contact information on one page. One round of revisions and launch are included. Your domain costs extra.</small></span>
-          <b>$350</b>
-        </label>
-        <a class="website-details" href="/bakersfield-web-design">What’s included in a one-page website?</a>
-        <label class="choice website-choice">
-          <input type="checkbox" id="profile" value="125">
-          <span><strong>Google Business Profile</strong><small>Google provides the listing for free. My fee covers entering your hours, service area and photos and walking you through verification. Google controls approval and placement.</small></span>
-          <b>$125</b>
-        </label>
-        <a class="website-details" href="/google-business-profile">How does Google verification work?</a>
-        <label class="choice website-choice" id="google-search">
-          <input type="checkbox" id="search-setup" value="150">
-          <span><strong>Google Search Setup</strong><small>Help customers find your website even if they don’t know your name. I’ll tailor your pages to local searches like “water heater repair in Bakersfield,” request indexing and check back after 30 days. Google decides whether and where you appear.</small></span>
-          <b>$150</b>
-        </label>
-        <a class="website-details" href="/bakersfield-web-design#search-details">What’s included in Google Search Setup?</a>
-        <label class="choice website-choice">
-          <input type="checkbox" id="email" value="150">
-          <span><strong>Business email</strong><small>I’ll connect one Google Workspace inbox to your domain, set up two-step sign-in and recovery, and test sending and receiving. Google charges separately. This selects $30/month support below. Uncheck it for setup only.</small></span>
-          <b>$150</b>
-        </label>
-        <a class="website-details" href="/business-email">What’s included in email setup?</a>
+        <ul class="service-options" role="list">
+          <li>
+            <p class="service-row">
+              <label class="choice website-choice">
+                <input aria-labelledby="website-name website-price" aria-describedby="website-info" type="checkbox" id="website" value="350">
+                <strong id="website-name">One-page website</strong> <b id="website-price">$350</b>
+                <small id="website-info">Give customers a place to see your work and call from a phone. I’ll put your services, photos and contact information on one page. One round of revisions and launch are included. Your domain costs extra.</small>
+              </label>
+            </p>
+            <a class="website-details" href="/bakersfield-web-design">What’s included in a one-page website?</a>
+          </li>
+          <li>
+            <p class="service-row">
+              <label class="choice website-choice">
+                <input aria-labelledby="profile-name profile-price" aria-describedby="profile-info" type="checkbox" id="profile" value="125">
+                <strong id="profile-name">Google Business Profile</strong> <b id="profile-price">$125</b>
+                <small id="profile-info">Google provides the listing for free. My fee covers entering your hours, service area and photos and walking you through verification. Google controls approval and placement.</small>
+              </label>
+            </p>
+            <a class="website-details" href="/google-business-profile">How does Google verification work?</a>
+          </li>
+          <li>
+            <p class="service-row">
+              <label class="choice website-choice" id="google-search">
+                <input aria-labelledby="search-setup-name search-setup-price" aria-describedby="search-setup-info" type="checkbox" id="search-setup" value="150">
+                <strong id="search-setup-name">Google Search Setup</strong> <b id="search-setup-price">$150</b>
+                <small id="search-setup-info">Help customers find your website even if they don’t know your name. I’ll tailor your pages to local searches like “water heater repair in Bakersfield,” request indexing and check back after 30 days. Google decides whether and where you appear.</small>
+              </label>
+            </p>
+            <a class="website-details" href="/bakersfield-web-design#search-details">What’s included in Google Search Setup?</a>
+          </li>
+          <li>
+            <p class="service-row">
+              <label class="choice website-choice">
+                <input aria-labelledby="email-name email-price" aria-describedby="email-info" type="checkbox" id="email" value="150">
+                <strong id="email-name">Business email</strong> <b id="email-price">$150</b>
+                <small id="email-info">I’ll connect one Google Workspace inbox to your domain, set up two-step sign-in and recovery, and test sending and receiving. Google charges separately. This selects $30/month support below. Uncheck it for setup only.</small>
+              </label>
+            </p>
+            <a class="website-details" href="/business-email">What’s included in email setup?</a>
+          </li>
+        </ul>
         <h2 id="care">Optional monthly support</h2>
         <p class="care-intro">A quick answer by <a href="#contact">email or text</a> is free. The minutes below cover time I spend checking settings, troubleshooting or making a change for you.</p>
-        <label class="choice">
-          <input type="checkbox" id="support" value="30">
-          <span><strong>Workspace support</strong><small>Use up to 30 minutes each month for business email or your Google Business Profile. For example, I can check a delivery issue or change your holiday hours.</small></span>
-          <b>$30/mo</b>
-        </label>
-        <label class="choice">
-          <input type="checkbox" id="care-site" value="30">
-          <span><strong>Website care</strong><small>Send me new project photos, updated service descriptions or a link you want checked. Includes up to 30 minutes of requested edits and checks per month.</small></span>
-          <b>$30/mo</b>
-        </label>
+        <ul class="service-options" role="list">
+          <li>
+            <p class="service-row">
+              <label class="choice">
+                <input aria-labelledby="support-name support-price" aria-describedby="support-info" type="checkbox" id="support" value="30">
+                <strong id="support-name">Workspace support</strong> <b id="support-price">$30/mo</b>
+                <small id="support-info">Use up to 30 minutes each month for business email or your Google Business Profile. For example, I can check a delivery issue or change your holiday hours.</small>
+              </label>
+            </p>
+          </li>
+          <li>
+            <p class="service-row">
+              <label class="choice">
+                <input aria-labelledby="care-site-name care-site-price" aria-describedby="care-site-info" type="checkbox" id="care-site" value="30">
+                <strong id="care-site-name">Website care</strong> <b id="care-site-price">$30/mo</b>
+                <small id="care-site-info">Send me new project photos, updated service descriptions or a link you want checked. Includes up to 30 minutes of requested edits and checks per month.</small>
+              </label>
+            </p>
+          </li>
+        </ul>
         <div class="combined-plan">
-          <div><strong>Both plans for $50/month</strong><small>Save $10 each month. You get 30 minutes for each service.</small></div>
-          <button type="button" id="both" hidden>Choose both</button>
+          <div id="both-details"><p><strong>Both plans for $50/month</strong></p> <small>Save $10 each month. You get 30 minutes for each service.</small></div>
+          <button type="button" id="both" aria-describedby="both-details" hidden>Choose both</button>
         </div>
         <p class="care-note">I’ll always ask before doing work that costs extra.</p>
         <div class="support-faq">
-          <details>
-            <summary>When is a plan worth it?</summary>
-            <p>At my $60 hourly rate, a one-off change has a $60 minimum. If you expect a small change most months, a $30 plan can cost less. If you only need one edit all year, paying for that visit can save you money.</p>
-            <p>Comfortable updating your hours or photos in your Google Business Profile? You can do that yourself. You can also send me several website edits together so I can quote them as one job.</p>
-          </details>
-          <details>
-            <summary>What uses my minutes?</summary>
-            <p>If checking a setting takes 10 minutes and testing the fix takes 5, you have 15 minutes left that month. Research counts too. Each plan has its own 30 minutes and unused time expires at the end of the month.</p>
-            <p>For bigger jobs, even if you have time left, I’ll send a separate quote. If you run out of time, I’ll stop and check with you. I need your approval before any extra charge.</p>
-          </details>
-          <details>
-            <summary>Am I signing up here?</summary>
-            <p>No. This is a planning tool. We’ll talk first and you can sign up separately. You can <a href="mailto:Clayton@claytronic.cloud?subject=Cancel%20monthly%20support">email me to cancel</a> anytime and keep your setup discount. Your Google email subscription continues unless you cancel it with Google.</p>
-          </details>
+          <div class="disclosure">
+            <h3 class="question">When is a plan worth it?</h3>
+            <div class="answer">
+              <p>At my $60 hourly rate, a one-off change has a $60 minimum. If you expect a small change most months, a $30 plan can cost less. If you only need one edit all year, paying for that visit can save you money.</p>
+              <p>Comfortable updating your hours or photos in your Google Business Profile? You can do that yourself. You can also send me several website edits together so I can quote them as one job.</p>
+            </div>
+          </div>
+          <div class="disclosure">
+            <h3 class="question">What uses my minutes?</h3>
+            <div class="answer">
+              <p>If checking a setting takes 10 minutes and testing the fix takes 5, you have 15 minutes left that month. Research counts too. Each plan has its own 30 minutes and unused time expires at the end of the month.</p>
+              <p>For bigger jobs, even if you have time left, I’ll send a separate quote. If you run out of time, I’ll stop and check with you. I need your approval before any extra charge.</p>
+            </div>
+          </div>
+          <div class="disclosure">
+            <h3 class="question">Am I signing up here?</h3>
+            <div class="answer">
+              <p>No. This is a planning tool. We’ll talk first and you can sign up separately. You can <a href="mailto:Clayton@claytronic.cloud?subject=Cancel%20monthly%20support">email me to cancel</a> anytime and keep your setup discount. Your Google email subscription continues unless you cancel it with Google.</p>
+            </div>
+          </div>
         </div>
         <a class="jump" href="#estimate" hidden>View estimate ↓</a>
         <h2>One-time help</h2>
-        <label class="choice">
-          <input type="checkbox" id="migration" value="150">
-          <span><strong>Move email and contacts</strong><small>Moving old mail is separate from starting a new inbox. I’ll review the amount in one account and give you a price before the transfer.</small></span>
-          <b>From $150</b>
-        </label>
-        <label class="choice">
-          <input type="checkbox" id="hourly" value="60">
-          <span><strong>Website changes &amp; IT help</strong><small>For occasional edits, network or equipment help, and payment setup. I bill a minimum of one hour for changes or two hours for a new project.</small></span>
-          <b>$60/hr</b>
-        </label>
+        <ul class="service-options" role="list">
+          <li>
+            <p class="service-row">
+              <label class="choice">
+                <input aria-labelledby="migration-name migration-price" aria-describedby="migration-info" type="checkbox" id="migration" value="150">
+                <strong id="migration-name">Move email and contacts</strong> <b id="migration-price">From $150</b>
+                <small id="migration-info">Moving old mail is separate from starting a new inbox. I’ll review the amount in one account and give you a price before the transfer.</small>
+              </label>
+            </p>
+          </li>
+          <li>
+            <p class="service-row">
+              <label class="choice">
+                <input aria-labelledby="hourly-name hourly-price" aria-describedby="hourly-info" type="checkbox" id="hourly" value="60">
+                <strong id="hourly-name">Website changes &amp; IT help</strong> <b id="hourly-price">$60/hr</b>
+                <small id="hourly-info">For occasional edits, network or equipment help, and payment setup. I bill a minimum of one hour for changes or two hours for a new project.</small>
+              </label>
+            </p>
+          </li>
+        </ul>
       </div>
-      <aside id="estimate" class="estimate" aria-label="Planning estimate">
-        <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-3.5-2-3.5 2-3.5-2L5 21V4a1 1 0 0 1 1-1Z M9 8h6M9 12h4"/></svg> Planning estimate</h2>
-        <div id="total" aria-live="polite" aria-atomic="true">
+      <aside tabindex="-1" id="estimate" class="estimate" aria-label="Planning estimate">
+        <h2><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-3.5-2-3.5 2-3.5-2L5 21V4a1 1 0 0 1 1-1Z M9 8h6M9 12h4"/></svg> Planning estimate</h2>
+        <div id="total" role="status" aria-atomic="true" aria-label="Estimate totals">
           <p>Select services to see your costs here.</p>
         </div>
-        <div id="year-cost" aria-live="polite" hidden></div>
+        <div id="year-cost" hidden></div>
         <p>These are my fees. <a href="#fees">Domain and provider costs</a> are separate. I’ll confirm the work and price in writing before we start.</p>
-        <a id="request" class="btn primary" href="mailto:Clayton@claytronic.cloud?subject=Project%20inquiry">Request a conversation <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        <a id="request" class="btn primary" href="mailto:Clayton@claytronic.cloud?subject=Project%20inquiry">Request a conversation <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
         <button type="button" id="copy" hidden>Copy email draft</button>
         <small id="copy-status" role="status"></small>
         <small>Open the draft in your email app or copy it into a message to <a href="mailto:Clayton@claytronic.cloud">Clayton@claytronic.cloud</a>. Fill in the brackets and send when ready. This won’t book work or commit you to pay.</small>
@@ -245,10 +295,10 @@
           <caption>My fees in each scenario</caption>
           <thead><tr><th scope="col">What you choose</th><th scope="col">Year one</th><th scope="col">Year two</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Website only<small>One page with photos, services and a way to call.</small></th><td>$350</td><td>$0</td></tr>
-            <tr><th scope="row">Website, listing and email<small>Website $350, Google Business Profile $125 and one inbox $150. No support plan.</small></th><td>$625</td><td>$0</td></tr>
-            <tr><th scope="row">Bundle with Workspace support<small>$600 setup, then $30 a month for email and listing help.</small></th><td>$960</td><td>$360</td></tr>
-            <tr><th scope="row">Bundle with both plans<small>$600 setup, then $50 a month including website care.</small></th><td>$1,200</td><td>$600</td></tr>
+            <tr><th scope="row">Website only <small>One page with photos, services and a way to call.</small></th><td>$350</td><td>$0</td></tr>
+            <tr><th scope="row">Website, listing and email <small>Website $350, Google Business Profile $125 and one inbox $150. No support plan.</small></th><td>$625</td><td>$0</td></tr>
+            <tr><th scope="row">Bundle with Workspace support <small>$600 setup, then $30 a month for email and listing help.</small></th><td>$960</td><td>$360</td></tr>
+            <tr><th scope="row">Bundle with both plans <small>$600 setup, then $50 a month including website care.</small></th><td>$1,200</td><td>$600</td></tr>
           </tbody>
         </table>
         <aside>
@@ -261,9 +311,9 @@
       <p class="example-note"><strong>Domain and Google fees are extra.</strong> Optional <a href="#google-search">Google Search Setup</a> adds $150 once. The table assumes current rates, 12 months per year on any selected plan and no extra work. A $0 means no recurring fee to me for that setup. You can cancel support anytime.</p>
     </div>
   </section>
-  <section id="fees" class="approach">
+  <section id="fees" class="approach" aria-labelledby="fees-title">
     <div class="wrap">
-      <h2>What you pay <span class="accent">separately</span></h2>
+      <h2 id="fees-title">What you pay <span class="accent">separately</span></h2>
       <div class="grid">
         <article class="card"><h3>Your domain</h3><p>Prices vary by name and extension. I’ll show you the registration term, price and current renewal rate before you decide. If I buy it for you, I’ll invoice it separately. You don’t need a registrar account to get started.</p></article>
         <article class="card"><h3>When it renews</h3><p>Say a domain costs $18 for the first year and $24 to renew. Your $350 site would cost $368 to launch and $24 to keep the name the next year. These are example prices. If I manage your domain, I’ll confirm the actual renewal cost and invoice you before renewing.</p></article>
@@ -272,15 +322,15 @@
       <a class="text-link" href="#pricing">Back to the estimate <span aria-hidden="true">↑</span></a>
     </div>
   </section>
-  <aside id="contact" class="closing"><div class="wrap"><h2>Want to talk <span class="accent">it through?</span></h2>
+  <aside id="contact" class="closing" aria-labelledby="contact-title"><div class="wrap"><h2 id="contact-title">Want to talk <span class="accent">it through?</span></h2>
     <div class="closing-actions call-options">
         <a class="btn primary" href="https://book.squareup.com/appointments/si50hyxos5qbli/location/LB9AQMAS12CYV/services/6EKV4YYJ7U57EAE4ZFHJQ6M7" rel="noreferrer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
           Request a free 15-minute call
         </a>
         <div class="direct-links">
-          <a href="mailto:clayton@claytronic.cloud"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
-          <a href="sms:+16615578669"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4V6a2 2 0 0 1 2-2Z"/><path d="M8 9h8m-8 4h5"/></svg>Text me</a>
+          <a href="mailto:clayton@claytronic.cloud"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
+          <a href="sms:+16615578669"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4V6a2 2 0 0 1 2-2Z"/><path d="M8 9h8m-8 4h5"/></svg>Text me</a>
         </div>
       </div>
   </div></aside>
@@ -290,6 +340,7 @@
     <a href="/google-business-profile">Google Business Profile</a>
     <a href="/portfolio">Local projects</a>
   </nav>
+</article>
 </main>
 <footer class="site-footer">
   <span>© 2026 Clayton Winn</span>

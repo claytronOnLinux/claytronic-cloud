@@ -66,8 +66,13 @@
 }
 </script>
 <link rel="stylesheet" href="/interior.css">
+<link rel="stylesheet" href="/access.css">
+<script defer src="/access.js"></script>
 </head>
 <body id="top">
+<nav class="access-tools" aria-label="Page shortcuts">
+  <a href="#main">Skip to main content</a>
+</nav>
 <header class="site-header">
   <a class="brand" href="/" aria-label="Claytronic Cloud home">
     <img class="mark" src="/assets/favicon.svg" alt="">
@@ -87,32 +92,32 @@
     <a class="navlink menu-close" href="#top">Close menu</a>
   </nav>
   <a class="email-cta" href="mailto:Clayton@claytronic.cloud">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
     Email me
   </a>
 </header>
 <nav class="wrap trail" aria-label="Breadcrumb">
   <a href="/">Home</a><span aria-hidden="true">›</span><span aria-current="page">Updates</span>
 </nav>
-<main class="updates-body">
+<main id="main" tabindex="-1" class="updates-body">
 <div class="updates-page">
   <h1>Updates</h1>
   <p class="lede">News about my services, billing and payments.</p>
 
   <!-- Add new notices above the others. Keep published IDs stable for shared links. -->
   <article id="invoice-payments" aria-labelledby="invoice-title">
-    <time datetime="2026-12-31">December 31, 2026</time>
+    <h2 id="invoice-title">Paying your invoice</h2>
+    <p class="notice-stamp">December 31, 2026</p>
     <div>
-      <h2 id="invoice-title">Paying your invoice</h2>
       <p>You can pay by credit card, debit card or bank transfer through Square. <strong>I don’t add a fee for paying by card.</strong></p>
       <p>Use the private link I send by email or text. Check the work and the total before you pay. If something looks off, contact me first.</p>
       <a href="/pay">Get help with an invoice →</a>
     </div>
   </article>
   <article id="google-billing" aria-labelledby="google-title">
-    <time datetime="2026-12-31">December 31, 2026</time>
+    <h2 id="google-title">What you pay for Google services</h2>
+    <p class="notice-stamp">December 31, 2026</p>
     <div>
-      <h2 id="google-title">What you pay for Google services</h2>
       <p>Your <a href="/google-business-profile">Google Business Profile</a> on Search and Maps is free. My setup fee covers the work of adding your business details, photos and service area, and helping with verification.</p>
       <p>If you choose <a href="/business-email">Google Workspace for business email</a>, you pay Google directly for the subscription. You keep control of the account, and I handle the setup.</p>
       <a href="/pricing">See setup prices →</a>
