@@ -17,6 +17,7 @@ let message = '';
 
 const projectPrompts = {
   website: 'What do you offer? Should visitors call, book, or request a quote?',
+  'search-setup': 'Share your website if you have one. Which services and towns should customers find you for?',
   profile: 'New listing or an update? Share a link if you have one.',
   email: 'What address would you like? Do you own the domain?',
   support: 'What email or listing help do you need?',
@@ -36,7 +37,7 @@ function buildMessage(selected, rows, bundled) {
   });
   if (!details.length) details.push('My project\n[What would you like to do? A sentence or two is plenty.]');
 
-  const needsBusinessInfo = selected.some(field => ['website', 'profile', 'email'].includes(field.id));
+  const needsBusinessInfo = selected.some(field => ['website', 'profile', 'email', 'search-setup'].includes(field.id));
   const businessInfo = needsBusinessInfo
     ? [
         'My business',
