@@ -1,0 +1,47 @@
+/* The inner pages share the homepage’s graphite header. */
+.trail { display:flex;align-items:center;gap:10px;padding-top:16px;color:var(--soft);font-size:.9rem;line-height:1.4 }
+.trail a { display:inline-flex;align-items:center;min-height:36px;color:var(--glow);text-decoration:none;font-weight:600 }
+.trail a:hover { text-decoration:underline }
+.trail [aria-hidden] { color:#94aaa7;font-size:1.22rem }
+.trail + main > :is(.bio,.design-intro,.work-intro,.price-heading,.service-lead) { padding-top:clamp(20px,2.6vw,42px) }
+.updates-body { background:white;padding:clamp(36px,5vw,68px) 0;margin-top:20px }
+.updates-page { margin:0 auto }
+.updates-page p a { display:inline;margin:0 }
+.price-shortcuts { display:flex;flex-wrap:wrap;gap:4px 24px }
+.price-shortcuts a { display:inline-block }
+.cost-examples { padding:clamp(44px,5vw,80px) 0;background:var(--night);color:white }
+.cost-examples h2 { margin:12px 0 18px }
+.example-intro,.example-note { color:var(--soft);max-width:74ch }
+.example-intro { font-size:1.08rem }
+.cost-comparison { display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:clamp(22px,5vw,76px);align-items:center;margin-block:30px }
+.cost-comparison table { border-collapse:collapse;width:100%;text-align:left;line-height:1.4;font-variant-numeric:tabular-nums }
+.cost-comparison caption { text-align:left;color:var(--glow);font-weight:650;padding-bottom:12px }
+.cost-comparison :is(th,td) { padding:16px 0;vertical-align:top;border-bottom:1px solid #ffffff36;font-weight:640 }
+.cost-comparison thead th { padding-top:0;color:var(--soft);font-size:.92rem;font-weight:500 }
+.cost-comparison :is(td,th:not(:first-child)) { text-align:right;white-space:nowrap;padding-left:clamp(12px,2vw,28px) }
+.cost-comparison small { display:block;margin-top:5px;max-width:44ch;color:var(--soft);font-size:.92rem;font-weight:420 }
+.cost-comparison aside { padding:clamp(22px,2.6vw,34px);background:var(--mist);color:var(--ink);border-radius:18px }
+.cost-comparison aside p { margin-top:14px }
+.cost-comparison aside a,.case-note a { display:inline-block;color:#076f68;margin-top:14px;font-weight:660 }
+.example-note { font-size:.95rem;max-width:88ch }
+.example-note strong { color:white }
+.case-note { margin:20px 0 6px;border-block:1px solid #c5d7d4 }
+.case-note summary { display:flex;gap:14px;align-items:center;justify-content:space-between;list-style:none;cursor:pointer;font-weight:650;font-size:.98rem;line-height:1.4;padding:14px 0 }
+.case-note summary::-webkit-details-marker { display:none }
+.case-note summary::after { content:"+";color:var(--accent);font-size:1.32rem;line-height:1 }
+.case-note[open] summary::after { content:"−" }
+.case-note summary:hover,.case-note[open] summary { color:var(--accent) }
+.story .case-note p { margin-top:0 }
+.case-note a { margin:12px 0 18px }
+@media(max-width:850px) {
+ .cost-comparison { grid-template-columns:minmax(0,1fr) }
+ .trail,.cost-examples .wrap { max-width:594px }
+ .price-shortcuts a { padding:8px 0 }
+}
+@media(max-width:560px) {
+ .trail { padding-top:10px;font-size:.85rem }
+ .cost-comparison table { font-size:.94rem }
+ .cost-comparison thead th,.cost-comparison small { font-size:.84rem }
+ .price-shortcuts { flex-direction:column;gap:0 }
+ .cost-comparison :is(td,th:not(:first-child)) { padding-left:10px }
+}

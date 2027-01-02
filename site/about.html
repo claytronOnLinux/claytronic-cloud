@@ -52,12 +52,31 @@
         "@id": "https://claytronic.cloud/about#clayton"
       },
       "description": "Small business web design, Google Workspace setup and IT support in Bakersfield, California."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://claytronic.cloud/about#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://claytronic.cloud/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About Clayton",
+          "item": "https://claytronic.cloud/about"
+        }
+      ]
     }
   ]
 }
 </script>
 <link rel="preload" as="font" href="/assets/fonts/dm-sans.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/interior.css">
 </head>
 <body id="top">
 
@@ -71,7 +90,7 @@
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg>
   </button>
   <nav class="header-nav" id="site-links" aria-label="Site">
-    <a class="navlink mobile-contact" href="/#contact">Get in touch</a>
+    <a class="navlink mobile-contact" href="#contact">Get in touch</a>
     <a class="navlink" href="/about" aria-current="page">About</a>
     <a class="navlink" href="/portfolio">Work</a>
     <a class="navlink" href="/pricing">Pricing</a>
@@ -83,6 +102,9 @@
     Email me
   </a>
 </header>
+<nav class="wrap trail" aria-label="Breadcrumb">
+  <a href="/">Home</a><span aria-hidden="true">›</span><span aria-current="page">About Clayton</span>
+</nav>
 
 <main class="about">
   <section class="wrap bio">
