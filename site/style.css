@@ -434,3 +434,18 @@ p { text-wrap:pretty }
 .support-faq p { max-width:62ch;color:var(--muted);font-size:.94rem;line-height:1.56;margin:0 22px 17px 0 }
 .support-faq a,.care-intro a { color:var(--accent);font-weight:600 }
 .care-note { margin:15px 0 0;color:var(--muted);font-size:.92rem;line-height:1.5 }
+
+/* Phone consultations */
+.call-options { display:grid;justify-items:start;gap:6px;width:fit-content;max-width:100% }
+.call-options .btn.primary { background:var(--glow);color:var(--night);min-height:48px;padding:14px 22px }
+.call-options .btn.primary:hover { background:white }
+.direct-links { display:flex;align-items:center;justify-content:space-around;gap:4px;width:100%;pointer-events:auto }
+.direct-links a { display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 10px;color:white;font-weight:600;text-decoration:none;font-size:15px }
+.direct-links a:hover { color:var(--glow);text-decoration:underline }
+.direct-links svg { width:18px;color:var(--glow) }
+.direct-links::before { content:'';width:1px;height:16px;background:#ffffff40;order:1 }
+.direct-links a:last-child { order:2 }
+@media(max-width:540px) {
+  .call-options { width:100%;justify-items:stretch }
+  .call-options .btn.primary { font-size:15px;text-align:center;padding:13px 9px }
+}
