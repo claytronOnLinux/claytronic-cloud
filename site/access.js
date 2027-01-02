@@ -16,6 +16,7 @@
 
   // A plain heading and its answer also work without scripting and in Safari Reader.
   // Add the control separately so readers that strip buttons keep the question.
+  const linkedAnswers = new Map();
   main.querySelectorAll('.disclosure').forEach((item, index) => {
     const heading = item.querySelector('.question');
     const answer = item.querySelector('.answer');
@@ -36,8 +37,16 @@
       button.setAttribute('aria-expanded', String(open));
     }
     button.addEventListener('click', () => expand(!item.classList.contains('is-open')));
+    if (item.id) linkedAnswers.set(item.id, expand);
     expand(item.hasAttribute('data-open'));
   });
+
+  // A shared question can load before the browser applies :target.
+  if (linkedAnswers.size) {
+    const openLinkedAnswer = () => linkedAnswers.get(location.hash.slice(1))?.(true);
+    openLinkedAnswer();
+    window.addEventListener('hashchange', openLinkedAnswer);
+  }
 
   // Derive the page outline from actual headings so it stays in reading order.
   const headings = main.querySelectorAll('h2, #pricing h3:not(.question)');

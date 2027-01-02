@@ -533,3 +533,16 @@ p { text-wrap:pretty }
   .design-actions { flex-direction:column;align-items:stretch;text-align:center;gap:6px }
   .design-actions .btn { width:100% }
 }
+
+/* Let the full navigation fit between the phone menu and desktop widths. */
+@media (min-width:721px) and (max-width:960px) {
+  #top .header-nav { gap:clamp(10px,calc(8vw - 48px),16px) }
+  #top .navlink,#top .email-cta { white-space:nowrap }
+  #top .site-header { gap:12px }
+}
+@media (min-width:721px) and (max-width:810px) {
+  #top .site-header { width:94vw }
+  #top .brand { font-size:17px;gap:5px }
+  #top .mark { width:29px }
+  #top .email-cta { padding:10px 12px }
+}

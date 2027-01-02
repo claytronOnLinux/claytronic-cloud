@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="246" viewBox="0 0 420 246" fill="none">
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#99dbd2" opacity=".36"/></pattern>
+    <radialGradient id="fade"><stop offset=".55" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    <mask id="soft"><ellipse cx="210" cy="123" rx="230" ry="151" fill="url(#fade)"/></mask>
+    <path id="leaf" d="M210 103Q165 62 81 64L43 174Q144 172 210 207Q276 172 377 174L339 64Q255 62 210 103Z"/>
+  </defs>
+  <rect width="420" height="246" fill="url(#dots)" mask="url(#soft)"/>
+  <g stroke="#95e5d7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <use href="#leaf" y="13" fill="#225451"/>
+    <use href="#leaf" y="7" fill="#15191d"/>
+    <use href="#leaf" fill="#192e30"/>
+    <path d="M210 103V207M210 103Q184 56 111 34L83 144Q168 155 210 207M210 103Q235 56 309 34L337 144Q257 155 210 207" fill="#1b3738"/>
+    <path d="M210 103V207M122 68Q167 83 190 108M117 89Q164 104 188 127M112 110Q148 118 169 134M230 108Q253 83 298 68M232 127Q256 104 303 89M234 145Q245 135 267 125"/>
+    <path d="M280 160L291 183L299 172L313 176L302 153Z" fill="#95e5d7"/>
+    <path d="M210 29V54M184 65L168 44M236 65L252 44"/>
+  </g>
+</svg>

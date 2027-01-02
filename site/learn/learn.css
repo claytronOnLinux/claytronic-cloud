@@ -1,0 +1,118 @@
+/* Learn index */
+.trail { flex-wrap:wrap;row-gap:0 }
+.library-intro,.article-head { color:white;padding-block:clamp(28px,3.6vw,54px) clamp(38px,5vw,72px) }
+.library-intro { display:grid;grid-template-columns:1.65fr 1fr;align-items:center;gap:4% }
+.library-intro h1 { font-size:clamp(3rem,6vw,5.25rem);line-height:1.02 }
+.library-intro h1 span { display:block;color:var(--glow) }
+.library-intro p { color:var(--soft);max-width:46ch;font-size:clamp(1.05rem,1.55vw,1.24rem);margin-top:22px }
+.book-art { background:url(/learn/book.svg) center/contain no-repeat;aspect-ratio:420/246 }
+.library-paper { background:white;color:var(--ink) }
+.guide-index-layout,.reading-layout,.next-layout { display:grid;grid-template-columns:minmax(205px,1fr) minmax(0,3fr);gap:6%;padding-block:clamp(40px,5.5vw,76px);align-items:start }
+.author-note,.byline { display:flex;gap:14px;align-items:center;font-size:.95rem }
+.author-note img,.byline img { flex:none;width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:50% 56% }
+.author-note p + p { color:var(--muted);font-size:.9rem }
+.author-note a { display:block;color:var(--accent);font-size:1.12rem;font-weight:680 }
+.guide-list { list-style:none;margin:0;padding:0 }
+.guide-list li + li { border-top:1px solid var(--line) }
+.guide-row a { color:inherit;text-decoration:none }
+.guide-row a::after { content:"";position:absolute;inset:0 }
+.guide-row { position:relative;display:grid;grid-template-columns:2.6rem 1fr 2rem;gap:16px;align-items:baseline;text-decoration:none;padding-block:28px }
+.guide-list li:first-child { padding-top:0 }
+.guide-list li:last-child { padding-bottom:0 }
+.guide-index { font-size:1rem;letter-spacing:.06em;color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums }
+.guide-row h2 { font-size:clamp(1.45rem,2.12vw,1.9rem);line-height:1.18;text-wrap:pretty;letter-spacing:-.035em }
+.guide-row p { margin-top:10px;color:var(--muted);font-size:1.05rem;max-width:60ch }
+.turn { font-size:1.6rem;color:var(--accent);line-height:1 }
+.guide-row:hover h2,.guide-row:focus-within h2 { color:var(--accent);text-decoration:underline;text-decoration-thickness:1px }
+/* Guide pages */
+.article-head h1 { max-width:24ch;text-wrap:balance;line-height:1.06 }
+.byline { margin-top:26px;color:var(--soft);flex-wrap:wrap;gap:8px 14px }
+.byline a,.byline a:hover { color:var(--glow);font-weight:650 }
+.byline span + span { border-left:1px solid #ffffff50;padding-left:14px }
+.contents { position:sticky;top:30px }
+.contents ol { list-style:none;margin:14px 0 0;padding:0 }
+.contents a { display:block;color:var(--muted);line-height:1.4;text-decoration:none;padding:10px 0;font-weight:550 }
+.contents li + li { border-top:1px solid var(--line) }
+.contents a:hover { color:var(--accent);text-decoration:underline }
+.prose { max-width:66ch;font-size:clamp(1.05rem,1.5vw,1.18rem);line-height:1.73;overflow-wrap:anywhere }
+.prose a { color:var(--accent);font-weight:600;text-decoration-thickness:1px }
+.prose a:hover,.author-note a:hover { color:var(--ink) }
+.answer-lead { font-size:clamp(1.26rem,1.86vw,1.56rem);line-height:1.48;letter-spacing:-.022em;font-weight:480 }
+.prose h2 { font-size:clamp(1.55rem,2.4vw,2.12rem);line-height:1.17;margin:1.55em 0 .5em;text-wrap:pretty }
+.prose p + p,.prose li + li { margin-top:.9em }
+.prose ol,.prose ul { padding-left:1.45em }
+.prose li::marker { font-weight:650;color:var(--accent) }
+.prose blockquote { margin:1.5em 0;padding:4px 0 4px 1.25em;border-left:4px solid var(--accent);font-weight:540;line-height:1.6 }
+.comparisons { margin:1.35em 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr 3fr }
+.comparisons > * { margin:0;border-top:1px solid var(--line);padding:1em 0 }
+.comparisons dt { font-weight:700;color:var(--accent) }
+.prose table { width:100%;margin:1.6em 0;font-variant-numeric:tabular-nums;border-collapse:collapse;text-align:right;line-height:1.4;font-size:.97em }
+.prose caption { text-align:left;font-weight:700;margin-bottom:.85em }
+.prose th,.prose td { padding:14px 6px;border-bottom:1px solid var(--line) }
+.prose th:first-child { text-align:left }
+.prose thead { color:var(--accent);background:var(--wash) }
+.checklist,.cost-tool { min-width:0;margin:1.5em 0;background:var(--wash);padding:clamp(18px,2vw,30px);border:0;border-radius:16px }
+.checklist legend { float:left;width:100%;font-weight:700;line-height:1.4;padding:0;margin-bottom:.6em }
+.checklist label { display:flex;clear:both;align-items:baseline;gap:12px;line-height:1.48;padding:12px 0;cursor:pointer;border-bottom:1px solid #cbd7d5 }
+.checklist input { flex:none;width:19px;height:19px;margin:0;accent-color:var(--accent);align-self:flex-start;margin-top:3px }
+.checklist small,.cost-tool .fine { display:block;margin-top:1em;color:var(--muted);font-size:.88rem;line-height:1.5 }
+.cost-tool h3 { margin-bottom:10px }
+.cost-tool p { font-size:1rem;line-height:1.5 }
+.inputs { display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px }
+.inputs label { font-size:.95rem;font-weight:620;min-width:0 }
+.inputs input { display:block;width:100%;min-height:46px;padding:6px 10px;font:inherit;font-size:1.05rem;font-weight:480;color:var(--ink);background:white;border:1px solid #788e8b;border-radius:7px;margin-top:5px }
+.inputs input[aria-invalid=true] { border:2px solid #972a20 }
+.totals { border-block:1px solid #bfd1ce;padding-block:1rem;margin:22px 0 12px;line-height:1.45 }
+.totals p { display:flex;flex-wrap:wrap;gap:0 12px;justify-content:space-between;font-variant-numeric:tabular-nums }
+.totals p + p { margin-top:.4em }
+.totals p:last-child { color:var(--accent);font-size:1.2rem;font-weight:680 }
+.cost-tool button { color:var(--accent);text-decoration:underline;text-underline-offset:4px;font-weight:670;font-size:1rem;min-height:44px }
+.next-guides { background:var(--wash) }
+.next-layout { padding-block:clamp(30px,4vw,52px) }
+.next-layout h2 { font-size:1.62rem }
+.next-layout a { display:flex;align-items:baseline;justify-content:space-between;color:var(--accent);font-size:1.08rem;font-weight:620;gap:1em;text-decoration:none;padding-bottom:12px }
+.next-layout a+a { padding-top:12px;border-top:1px solid var(--line) }
+.next-layout a:last-child { padding-bottom:0 }
+.next-layout a:hover { text-decoration:underline }
+.guide-contact { color:white }
+.guide-contact .wrap { padding-block:clamp(42px,5vw,70px);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px }
+.guide-contact h2 { font-size:clamp(2rem,3.3vw,2.75rem) }
+.guide-contact p { max-width:50ch;color:var(--soft);margin-top:14px;font-size:1.08rem }
+.guide-contact a { background:var(--glow);color:var(--ink) }
+.guide-contact a:hover { background:white;color:var(--ink) }
+@media(max-height:500px) { .contents { position:static } }
+@media(max-width:850px) {
+  .trail,.library-intro,.guide-index-layout,.article-head,.reading-layout,.next-layout,.guide-contact .wrap { max-width:620px }
+  .guide-index-layout,.reading-layout,.next-layout { grid-template-columns:minmax(0,1fr);gap:26px }
+  .library-intro { display:block }
+  .book-art,.contents { display:none }
+  .author-note a { display:inline;font-size:1rem }
+  .guide-row { gap:10px;grid-template-columns:1.85rem 1fr 1.2rem;padding-block:23px }
+  .guide-row p { font-size:1rem }
+  .article-head h1 { font-size:clamp(2.05rem,7vw,3rem) }
+  .guide-index-layout { padding-top:28px }
+  .guide-list li:first-child { border-top:1px solid var(--line);padding-top:22px }
+}
+@media(max-width:540px) {
+  .library-intro h1 { font-size:clamp(2.3rem,10.8vw,3.1rem) }
+  .byline { display:grid;grid-template-columns:auto 1fr;gap:0 12px }
+  .byline img { grid-row:span 2 }
+  .byline span + span { border:0;padding:0;font-size:.84rem }
+  .guide-index { display:none }
+  .guide-row { grid-template-columns:1fr 1.25rem }
+  .inputs,.comparisons { grid-template-columns:minmax(0,1fr) }
+  .comparisons dt { padding-bottom:.2em }
+  .comparisons dd { border:0;padding-top:0 }
+  .prose table { font-size:.9rem }
+  .prose th,.prose td { padding:12px 4px }
+  .trail { font-size:.83rem;gap:0 7px }
+}
+@media print {
+  .contents,.guide-contact,.next-guides,.site-header,.site-footer,.trail,.access-tools,.cost-tool button { display:none }
+  #top,.article-head,.byline,.byline a,.library-intro,.library-intro p,.library-intro h1 span { background:white;color:black }
+  .reading-layout { display:block }
+  .prose { max-width:none }
+  .article-head { padding:0 0 1rem }
+  .prose h2 { break-after:avoid }
+  .checklist,.cost-tool,.prose table { break-inside:avoid }
+}

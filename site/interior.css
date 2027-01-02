@@ -4,6 +4,8 @@
 .trail a:hover { text-decoration:underline }
 .trail [aria-hidden] { color:#94aaa7;font-size:1.22rem }
 .trail + main > :is(.bio,.design-intro,.service-lead), .trail + main > article > :is(.price-heading,.work-intro) { padding-top:clamp(20px,2.6vw,42px) }
+.design-questions + .design-questions { padding-top:0 }
+#fees p a { display:inline-block; padding-block:.3rem; color:var(--accent); font-weight:600 }
 .updates-body { background:white;padding:clamp(36px,5vw,68px) 0;margin-top:20px }
 .updates-page { margin:0 auto }
 .updates-page p a { display:inline;margin:0 }
