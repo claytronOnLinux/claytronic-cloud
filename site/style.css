@@ -51,7 +51,7 @@ p { text-wrap:pretty }
 .dim { color:var(--accent);font-weight:550 }
 .header-nav { margin-left:auto;gap:clamp(20px,2.7vw,40px);font-weight:570;font-size:15px }
 .navlink { padding:10px 0 }
-.menu-toggle,.mobile-contact,.intro-summary { display:none }
+.menu-toggle,.menu-close,.mobile-contact,.intro-summary { display:none }
 .navlink[aria-current] { color:var(--accent) }
 .email-cta,.btn,.pricing-layout button,.jump {
   justify-content:center;gap:12px;border-radius:10px;font-size:15px;font-weight:650;
@@ -235,19 +235,32 @@ p { text-wrap:pretty }
   .navlink { font-size:14px }
   .email-cta { padding:10px 15px;font-size:14px }
 }
+/* Only animate an intentional menu opening. Keep the header still on load. */
+@media (max-width:720px) and (prefers-reduced-motion:no-preference) {
+  button.menu-toggle[aria-expanded="true"] + .header-nav:not(:target) {
+    animation:menu-enter 140ms ease-out;
+  }
+  @keyframes menu-enter {
+    from { opacity:0; transform:translateY(-4px) }
+    to { opacity:1; transform:translateY(0) }
+  }
+}
 @media (max-width:720px) {
   .site-header { padding:17px 0 3px;flex-wrap:wrap;justify-content:space-between;gap:10px }
   .site-header:has(.email-cta) .header-nav { order:3;width:100%;justify-content:space-between }
   .site-header:not(:has(.email-cta)) { padding-bottom:15px }
   .header-nav { margin:0 }
 
-  /* One compact header row on phones. Links stay visible if scripting is off. */
+  /* The fallback link and the enhanced button share the same space. */
   #top .site-header { min-height:72px;padding:12px 0;gap:0 }
   #top .email-cta,.hero .text-link,.intro-services { display:none }
   #top .menu-toggle { display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px;font-weight:550 }
   .menu-toggle svg { width:22px;height:22px }
   .menu-toggle[aria-expanded="true"] { color:var(--glow) }
-  #top .menu-toggle:not([hidden])[aria-expanded="false"] + .header-nav { display:none }
+  #top a.menu-toggle + .header-nav:not(:target),
+  #top button.menu-toggle[aria-expanded="false"] + .header-nav { display:none }
+  /* Keep the close link in place if someone tapped before JS arrived. */
+  #top .header-nav:target .menu-close { display:block }
   #top .header-nav { display:grid;gap:0;grid-template-columns:1fr;justify-items:stretch;padding-top:10px }
   #top .navlink { border-top:1px solid var(--line);font-size:16px;padding:12px 0 }
   .mobile-contact { display:block }
